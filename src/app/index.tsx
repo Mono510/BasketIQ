@@ -1,6 +1,6 @@
-import Constants from 'expo-constants';
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import appConfig from '../../app.json';
 import { ModuleCards } from '../catalog';
 import { CoachCard } from '../coach-card';
 import { learningItems, measureProgress, themeForPoint } from '../content';
@@ -16,7 +16,6 @@ export default function HomeScreen() {
   const progress = measureProgress(completed);
   const next = learningItems.find(item => !completed.has(item.id));
   const theme = next?.module === 'reglas' ? themeForPoint(next.id) : undefined;
-  const version = Constants.expoConfig?.version;
 
   return (
     <View style={home.page}>
@@ -46,7 +45,7 @@ export default function HomeScreen() {
         <SectionTitle>Módulos</SectionTitle>
         <ModuleCards />
       </View>
-      {version && <Text style={styles.description}>Versión {version}</Text>}
+      <Text style={styles.description}>Versión {appConfig.expo.version}</Text>
     </View>
   );
 }

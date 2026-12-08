@@ -1,8 +1,12 @@
 # Versiones de BasketIQ
 
+## v0.1.1 · 8 de diciembre de 2026
+
+Primera demo web para reuniones con la UDP. El número de versión que aparece en Inicio corresponde al de la etiqueta de Git.
+
 ## v0.1.0 · 8 de diciembre de 2026
 
-Primera versión de prueba para reuniones con la UDP.
+Registro inicial del prototipo.
 
 - Inicio y rutas de los cinco módulos con progreso guardado en el dispositivo.
 - Reglas y bases con referencias FIBA, 45 videos, quizzes y guía PDF descargable.
