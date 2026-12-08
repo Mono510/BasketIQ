@@ -1,0 +1,158 @@
+[
+  {
+    "id": "leer-la-ayuda-5x5",
+    "format": "5x5",
+    "level": "Intermedio",
+    "title": "¿Quién dejó libre la esquina?",
+    "intro": "Hoy te voy a mostrar una penetración en cinco contra cinco. Fíjate en quién deja libre la esquina.",
+    "actors": {
+      "A1": [2.4, 9.55], "A2": [6.9, 1.95], "A3": [-6.8, 1.8], "A4": [-5.45, 8.6], "A5": [1.15, 5.35],
+      "D1": [2.05, 8.7], "D2": [5.86, 2.55], "D3": [-5.75, 2.35], "D4": [-4.85, 7.6], "D5": [0.5, 4.8]
+    },
+    "motion": [
+      [0, {}],
+      [1.4, {"A5": [2.42, 8.1], "D5": [1.7, 7.25], "A1": [2.85, 9.5], "D1": [2.35, 8.85]}],
+      [2.3, {"A1": [4.25, 8.05], "D1": [3.05, 8.45], "D5": [2.65, 6.9], "A5": [2.42, 8.1]}],
+      [3.55, {"A1": [3.95, 5.4], "D1": [3.9, 6.75], "D5": [2.8, 5.7], "A5": [1.5, 5], "D2": [4.4, 3.85], "D4": [-4, 7.1]}],
+      [4.45, {"A1": [3.3, 4.3], "D1": [3.62, 5.35], "D5": [2.28, 4.6], "A5": [1.1, 3.75], "D2": [3.85, 3.3]}],
+      [5.55, {"A1": [3.25, 4.05], "D1": [3.55, 4.85], "D2": [4.82, 3.04], "A5": [0.95, 2.6]}],
+      [6.35, {"A2": [6.9, 1.95], "D2": [5.55, 2.78]}],
+      [8, {"A1": [2.85, 3.65], "A5": [0.6, 2.25], "D5": [1.55, 3.2], "D2": [6.28, 2.7]}]
+    ],
+    "ball": [[0,2.9,9.55,0.95],[1.4,3.3,9.35,0.75],[2.3,4.58,7.95,1],[3.55,4.33,5.3,0.85],[4.35,3.7,4.22,1.2],[4.56,4.35,3.95,1.52],[5.05,6.85,2.10,1.63],[5.75,6.85,2.1,2.27],[6.48,3.4,1.82,4.65],[7.18,0,1.575,3.07],[7.46,0,1.575,2.25],[8,0,1.575,0.25]],
+    "dribbleUntil": 4.35,
+    "shot": ["A2", 5.2, 5.85, 6.15],
+    "variants": {
+      "D2": [[0,5.86,2.55],[3.3,5.75,2.73],[4.75,5.93,2.7]],
+      "D3": [[0,-5.75,2.35],[2.1,-4.05,2.6],[3.3,-1.95,2.8],[4.75,1.65,3.25]],
+      "D4": [[0,-4.85,7.6],[3.3,-3.5,6.75],[4.75,-3.05,4.7]]
+    },
+    "chapters": [
+      {"heading": "¿Quién dejó libre la esquina?", "tag":"MIRA LA POSESIÓN", "mode":"play", "scene":[0,8], "say":"El base usa el bloqueo y penetra. La defensa se cierra y la pelota sale a la esquina. ¿Quién dejó libre al tirador?"},
+      {"heading": "La ayuda deja un pase", "tag":"PAUSA EN LA DECISIÓN", "mode":"freeze", "scene":[4.35,4.35], "who":["D2","A2"], "arrows":[["@D2","D2","help"],["A1","A2","pass"]], "say":"El defensor de la esquina entra a frenar al base. Su atacante queda libre y a un solo pase."},
+      {"heading":"El pase llega antes", "tag":"REPETICIÓN LENTA", "mode":"replay", "scene":[4.22,7.48], "who":["A2"], "arrows":[["A1","A2","pass"]], "say":"Mira la distancia. La pelota llega antes que el defensor y el tirador alcanza a acomodar los pies para lanzar."},
+      {"heading":"Coordina la ayuda", "tag":"OTRA RESPUESTA", "mode":"variant", "scene":[2.6,4.65], "who":["D2","D3"], "arrows":[["D3","A1","cover"],["D2","A2","cover"]], "say":"En esta cobertura, la ayuda viene desde el otro lado. El defensor de la esquina se queda con el tirador."}
+    ]
+  },
+  {
+    "id": "cubrir-la-continuacion-3x3",
+    "format": "3x3",
+    "level": "Intermedio",
+    "title": "¿Quién tomó al bloqueador?",
+    "intro": "Hoy te voy a mostrar cómo cambiar la marca en un bloqueo directo. Sigue a los dos defensores.",
+    "actors": {
+      "A1": [3.8, 8.65], "A2": [0.95, 5.65], "A3": [-6.8, 2],
+      "D1": [3.3, 7.65], "D2": [0.75, 4.95], "D3": [-5.7, 2.5]
+    },
+    "motion": [
+      [0, {}],
+      [1.6, {"A2": [2.5, 7.5], "D2": [1.95, 6.5], "A1": [3.84, 8.56]}],
+      [2.5, {"A1": [1.25, 8.15], "D1": [2.8, 8.05], "D2": [1.25, 7.25], "A2": [2.5, 7.5]}],
+      [3.6, {"A1": [0.2, 7.45], "D1": [1.07, 7.32], "D2": [-0.45, 6.47], "A2": [2.47, 4.65], "D3": [-4.85, 2.7]}],
+      [4.55, {"A1": [-0.56, 6.68], "D1": [0.48, 6.95], "D2": [-1.12, 5.75], "A2": [1.83, 3.04]}],
+      [5.6, {"A2": [0.82, 2.05], "D3": [-3.45, 2.25], "D1": [1.15, 5.67]}],
+      [7.45, {"A2": [0.27, 1.52], "D3": [-2.4, 2.2], "D1": [1.4, 3.5]}]
+    ],
+    "ball": [[0,4.2,8.67,0.9],[1.6,4.25,8.51,0.7],[2.5,1.65,8.03,1],[3.6,0.45,7.15,0.72],[4.24,-0.02,6.75,1.25],[4.53,0.65,5.62,0.46],[5.05,1.38,2.79,1.4],[5.66,0.82,2.03,2.52],[6.25,0,1.575,3.05],[6.62,0,1.575,2.15],[7.45,0,1.575,0.35]],
+    "dribbleUntil": 4.25,
+    "shot": ["A2", 5.03, 5.66, 5.94],
+    "variants": {
+      "D1": [[0,3.3,7.65],[2.5,2.8,8.05],[3.6,2,4.93],[4.55,1.37,3.6]],
+      "D2": [[0,0.75,4.95],[2.5,1.25,7.25],[3.6,-0.45,6.47],[4.55,-1.12,5.75]]
+    },
+    "chapters": [
+      {"heading":"¿Quién tomó al bloqueador?", "tag":"MIRA LA POSESIÓN", "mode":"play", "scene":[0,7.45], "say":"En este tres contra tres la defensa acordó cambiar. El base usa el bloqueo y su compañero corta al aro. ¿Quién lo sigue?"},
+      {"heading":"Dos sobre el balón", "tag":"PAUSA EN LA DECISIÓN", "mode":"freeze", "scene":[3.9,3.9], "who":["D1","D2","A2"], "arrows":[["D1","A1","help"],["D2","A1","help"]], "say":"Los dos defensores siguen al base. El bloqueador corta sin marca y el tercer defensor sigue ocupado con el tirador."},
+      {"heading":"El corte queda libre", "tag":"REPETICIÓN LENTA", "mode":"replay", "scene":[3.8,6.55], "who":["A2"], "arrows":[["A1","A2","pass"]], "say":"El base ve el corte y mete el pase antes de que llegue la ayuda. Su compañero recibe y termina cerca del aro."},
+      {"heading":"Una marca para cada uno", "tag":"OTRA RESPUESTA", "mode":"variant", "scene":[2.1,4.22], "who":["D1","D2"], "arrows":[["D1","A2","cover"],["D2","A1","cover"]], "say":"Con el cambio acordado, uno toma al base y el otro sigue al bloqueador. Mira cómo se cierra el pase."}
+    ]
+  },
+  {
+    "id": "pantalla-directa-3x3", "format": "3x3", "level": "Básico",
+    "title": "Pantalla directa y continuación",
+    "intro": "Empecemos con una pantalla directa en tres contra tres. Hoy te voy a mostrar cómo se coordinan el base y el bloqueador.",
+    "actors": {"A1":[-3.8,9.15],"A2":[-0.6,5.65],"A3":[6.85,2.2],"D1":[-3.4,8.2],"D2":[-0.3,4.85],"D3":[5.72,2.7]},
+    "motion": [
+      [0,{}],[1.75,{"A1":[-3.35,9.05],"A2":[-2.48,8.15],"D2":[-1.42,6.82]}],
+      [3.05,{"A1":[-0.95,8.95],"D1":[-2.99,7.96],"D2":[-0.75,7.39]}],
+      [4.3,{"A1":[0.82,6.7],"A2":[-1.48,4.02],"D1":[-0.92,8.05],"D2":[0.28,6.04]}],
+      [5.55,{"A1":[1.16,5.92],"A2":[-0.66,2.39],"D1":[0.53,7.1],"D2":[0.7,5.41],"D3":[5.18,2.85]}],
+      [7.1,{"A2":[-0.22,1.96],"D2":[0.45,3.72],"D3":[4.7,2.68]}]
+    ],
+    "ball": [[0,-3.48,9.28,0.92],[1.75,-3.01,9.06,0.88],[3.05,-0.6,8.89,0.92],[4.25,1.04,6.67,1.1],[4.63,0.58,5.7,0.2],[5.29,-0.66,2.8,1.38],[5.71,-0.56,2.27,2.4],[6.35,0,1.575,3.05],[7.1,0,1.575,0.3]],
+    "dribbleUntil": 4.23, "shot":["A2",5.28,5.7,5.98],
+    "chapters": [
+      {"heading":"Las dos funciones","tag":"POSICIÓN INICIAL","mode":"play","scene":[0,1.75],"who":["A1","A2"],"say":"El base tiene el balón. Su compañero se coloca junto al defensor y se detiene antes del contacto. El tercer atacante conserva la esquina."},
+      {"heading":"Pasa cerca de la pantalla","tag":"USA EL BLOQUEO","mode":"replay","scene":[1.7,4.3],"who":["A1","A2"],"say":"El base pasa cerca del bloqueador. Eso obliga a su defensor a rodearlo. Cuando el base ya pasó, el bloqueador gira hacia el aro."},
+      {"heading":"Busca la continuación","tag":"LEE EL PASE","mode":"freeze","scene":[4.25,4.25],"who":["A1","A2"],"arrows":[["A1","A2","pass"]],"say":"El segundo defensor sale a frenar el bote. Con la línea libre, el base puede pasarle al compañero que corta."},
+      {"heading":"Pantalla, giro y pase","tag":"POSESIÓN COMPLETA","mode":"play","scene":[0,7.1],"say":"Mira la jugada de corrido. El bloqueo abre espacio, el compañero gira hacia la canasta y el pase llega antes de que vuelva la defensa."}
+    ]
+  },
+  {
+    "id": "pase-y-corte-5x5", "format": "5x5", "level": "Básico",
+    "title": "Pase y corte hacia el aro",
+    "intro": "Hoy te voy a mostrar el pase y corte en cinco contra cinco. Mira qué hace el base después de soltar el balón.",
+    "actors": {"A1":[0,10.05],"A2":[5.55,7.45],"A3":[6.85,1.9],"A4":[-5.65,8.2],"A5":[-2.6,2.55],"D1":[0.65,9.35],"D2":[4.82,6.85],"D3":[5.95,2.6],"D4":[-4.95,7.45],"D5":[-2.05,2.94]},
+    "motion": [
+      [0,{}],[1.55,{"A1":[-0.24,9.7],"D1":[0.92,9.2],"A2":[5.05,7.92],"D2":[4.53,7.1]}],
+      [2.6,{"A1":[-0.35,7.65],"D1":[0.95,8.72],"A2":[5.16,7.87]}],
+      [3.8,{"A1":[0.78,4.72],"D1":[0.43,7.28],"D5":[-1.82,2.98],"A4":[-4.92,9.1]}],
+      [5.55,{"A1":[0.53,2.51],"D1":[0.74,4.67],"A5":[-2.72,2.25],"D2":[4.43,6.81]}],
+      [7.2,{"A1":[0.27,1.92],"D1":[0.62,3.38],"D5":[-1.71,2.86]}]
+    ],
+    "ball": [[0,0.36,10,1.06],[0.8,0.19,9.87,1.12],[1.55,5.08,7.97,1.52],[3.59,5.13,7.72,1.4],[4.02,3.15,6.15,1.6],[4.98,0.67,3.26,1.55],[5.72,0.49,2.29,2.54],[6.27,0,1.575,3.06],[7.2,0,1.575,0.34]],
+    "dribbleUntil": 0.47, "shot":["A1",5.03,5.72,5.98],
+    "chapters": [
+      {"heading":"Pasa al ala","tag":"PRIMER MOVIMIENTO","mode":"play","scene":[0,1.75],"who":["A1","A2"],"say":"El base pasa al ala. Mantén las esquinas y el lado contrario ocupados para dejar un carril hacia la canasta."},
+      {"heading":"Aprovecha que mira el balón","tag":"PAUSA EN EL CORTE","mode":"freeze","scene":[2.62,2.62],"who":["A1","D1"],"say":"El defensor gira la mirada hacia el pase. El base cambia de ritmo y corta al aro por delante de él."},
+      {"heading":"Devuelve solo si hay línea","tag":"REPETICIÓN LENTA","mode":"replay","scene":[3.58,6.85],"who":["A1"],"arrows":[["A2","A1","pass"]],"say":"El receptor lee el corte. Si la línea queda libre, devuelve la pelota por delante para que el compañero reciba en movimiento."},
+      {"heading":"El pase abre el corte","tag":"POSESIÓN COMPLETA","mode":"play","scene":[0,7.2],"say":"Ahora mira los dos pases y el corte en una sola secuencia. La separación de los otros jugadores mantiene el camino abierto."}
+    ]
+  },
+  {
+    "id": "spain-pick-and-roll-3x3", "format": "3x3", "level": "Avanzado",
+    "title": "Spain Pick and Roll en 3x3",
+    "intro": "Hoy te voy a mostrar el Spain pick and roll. Fíjate en el tercer atacante. Su bloqueo cambia la lectura de toda la jugada.",
+    "actors": {"A1":[-2.2,10.1],"A2":[0.25,5.65],"A3":[2.95,3.1],"D1":[-2,9.15],"D2":[0.52,4.83],"D3":[2.48,3.7]},
+    "motion": [
+      [0,{}],[1.55,{"A1":[-1.75,9.8],"A2":[-1.38,8.35],"D2":[-0.35,7.4],"A3":[0.55,5.88],"D3":[1.75,4.9]}],
+      [2.8,{"A1":[0.78,8.48],"A2":[-1.38,8.35],"A3":[-0.24,6.27],"D1":[-1.6,9.15],"D2":[-0.18,7.03],"D3":[0.75,5.3]}],
+      [3.85,{"A1":[2.05,6.74],"A2":[-1.02,4.92],"A3":[0.48,6.65],"D1":[0.68,8.22],"D2":[-0.4,6.6],"D3":[-0.57,4.85]}],
+      [5.05,{"A1":[2.77,6.15],"A2":[-0.5,2.58],"A3":[4.68,8.1],"D1":[1.55,7.28],"D2":[-0.62,5.11],"D3":[-0.72,3.46]}],
+      [6.42,{"A1":[2.5,5.7],"A2":[-0.49,2.15],"A3":[5.22,8.37],"D1":[2.27,6.62],"D2":[0.55,4.56],"D3":[2.18,5.61]}],
+      [8.15,{"A2":[0.12,2.36],"D3":[3.75,6.92]}]
+    ],
+    "ball": [[0,-1.79,10.03,1.02],[1.55,-1.38,9.71,0.9],[2.8,1.14,8.36,0.95],[3.85,2.44,6.7,0.86],[4.73,3.03,6.2,1.38],[5.42,4.83,8.16,1.51],[6.23,5.14,8.28,2.37],[7.05,2.6,4.78,4.75],[7.84,0,1.575,3.1],[8.15,0,1.575,2.05]],
+    "dribbleUntil":4.58,"shot":["A3",5.45,6.23,6.6],
+    "chapters":[
+      {"heading":"Dos bloqueos, tres atacantes","tag":"POSESIÓN COMPLETA","mode":"play","scene":[0,8.15],"say":"Primero hay un bloqueo al balón. Después, el tercer atacante bloquea al defensor del que va a cortar y se abre para recibir."},
+      {"heading":"El segundo bloqueo","tag":"PAUSA EN LA DECISIÓN","mode":"freeze","scene":[2.9,2.9],"who":["A2","A3","D2"],"arrows":[["A3","D2","help"]],"say":"El segundo bloqueo se coloca a espaldas del defensor del bloqueador. Eso le retrasa y abre la continuación hacia el aro."},
+      {"heading":"Ayudaron al corte","tag":"LEE AL TERCER DEFENSOR","mode":"freeze","scene":[4.92,4.92],"who":["D3","A2","A3"],"arrows":[["D3","A2","help"],["A1","A3","pass"]],"say":"El tercer defensor baja a cubrir el corte. Esa ayuda deja libre al atacante que puso el segundo bloqueo y se abrió al perímetro."},
+      {"heading":"Pase al jugador libre","tag":"REPETICIÓN LENTA","mode":"replay","scene":[4.65,8.15],"who":["A3"],"arrows":[["A1","A3","pass"]],"say":"El base encuentra el pase exterior. Si el defensor se hubiese quedado con el tirador, la primera opción habría sido el corte al aro."}
+    ]
+  },
+  {
+    "id": "horns-segunda-pantalla-5x5", "format": "5x5", "level": "Avanzado",
+    "title": "Horns con segunda pantalla",
+    "intro": "Hoy te voy a mostrar una variante de Horns en cinco contra cinco. Observa la primera pantalla, el cambio de lado y la ayuda de la esquina.",
+    "actors": {"A1":[0,10.5],"A2":[6.85,2.15],"A3":[-6.85,1.8],"A4":[-2.65,5.76],"A5":[2.65,5.76],"D1":[0.12,9.6],"D2":[5.98,2.58],"D3":[-5.81,2.47],"D4":[-2.27,4.85],"D5":[2.26,4.9]},
+    "motion": [
+      [0,{}],[1.55,{"A1":[-0.5,10.3],"A4":[-1.42,9.26],"D4":[-1.75,8.45],"D1":[-0.37,9.61]}],
+      [2.55,{"A1":[-3.67,8.74],"D1":[-2.2,9.23],"D4":[-3.19,7.65],"A5":[-1.66,7.34],"D5":[0.55,6.35]}],
+      [3.7,{"A1":[-2.8,8.26],"A4":[-5.18,7.28],"A5":[-1.53,8.13],"D5":[-0.88,7.42],"D1":[-3.53,8.05],"D4":[-4.35,7.09]}],
+      [4.85,{"A1":[0.54,8.15],"A5":[-0.92,5.56],"D1":[-2.22,8.66],"D5":[0.64,7.05],"D3":[-3.45,3.16]}],
+      [5.9,{"A1":[1.88,7.15],"A5":[-0.55,3.13],"D1":[-0.15,8.39],"D5":[1.22,6.37],"D3":[-1.88,3.49]}],
+      [7.22,{"A1":[1.65,6.82],"A5":[-0.46,2.36],"D3":[-4.36,2.61],"D4":[-4.98,5.8]}],
+      [9.1,{"A5":[0,2.18],"D3":[-5.91,2.41],"D4":[-5.22,5.05]}]
+    ],
+    "ball": [[0,0.44,10.49,1],[1.55,-0.22,10.2,0.88],[2.55,-3.37,8.7,1],[3.7,-2.5,8.23,0.87],[4.85,0.84,8.07,0.93],[5.86,2.15,7.12,1.25],[6.3,-0.24,5.59,2.03],[7.08,-6.69,1.91,1.65],[7.69,-6.77,1.89,2.36],[8.32,-3.36,1.73,4.74],[8.95,0,1.575,3.03],[9.1,0,1.575,2.45]],
+    "dribbleUntil":5.78,"shot":["A3",7.1,7.69,8.04],
+    "variants": {"D3":[[0,-5.81,2.47],[4.85,-5.73,2.6],[5.9,-5.76,2.58]]},
+    "chapters":[
+      {"heading":"Dos codos y dos esquinas","tag":"POSESIÓN COMPLETA","mode":"play","scene":[0,9.1],"say":"Horns empieza con dos jugadores a la altura de los codos. El base usa una pantalla. La defensa tapa la entrada y él cambia de lado."},
+      {"heading":"Llega la segunda pantalla","tag":"REPETICIÓN DEL CAMBIO","mode":"replay","scene":[2.4,5.31],"who":["A1","A5"],"say":"El otro interior sube para poner una segunda pantalla. Al girar hacia el aro, obliga a la defensa de atrás a decidir si ayuda."},
+      {"heading":"La ayuda abre la esquina","tag":"PAUSA EN LA DECISIÓN","mode":"freeze","scene":[5.85,5.85],"who":["D3","A3","A5"],"arrows":[["D3","A5","help"],["A1","A3","pass"]],"say":"El defensor del lado débil baja para cubrir la continuación. Mira la esquina que dejó libre y la línea que se abre para el pase."},
+      {"heading":"Pase cruzado","tag":"REPETICIÓN LENTA","mode":"replay","scene":[5.8,9.08],"who":["A3"],"arrows":[["A1","A3","pass"]],"say":"El base cruza la pelota hacia la esquina. Si esa ayuda no baja, vuelve a leer al interior que continúa. La defensa te indica cuál pase aparece."}
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bote-controlado", "module": "tecnica", "level": "basico", "title": "Bote controlado",
+    "intro": "Controla la altura del bote mientras mantienes la vista al frente.",
+    "prompt": "¿Qué te ayuda a ver a un compañero sin perder el control?", "options": ["Mirar la pelota en todos los botes", "Mantener la vista al frente y practicar a un ritmo controlable"], "answer": 1,
+    "feedback": "Ve más lento si lo necesitas. El objetivo es poder levantar la mirada sin perder el balón.",
+    "scenes": [
+      ["Una base estable", "Flexiona suavemente las piernas.", "Separa los pies hasta encontrar una base estable y flexiona un poco las piernas. Bota al costado de tu cuerpo. La mano acompaña la pelota hacia el suelo y se prepara para recibir el siguiente rebote."],
+      ["Controla la altura", "Bote bajo cuando hay presión.", "Con un defensor cerca, mantén el bote más bajo y ligeramente al costado. Puedes poner tu cuerpo entre el defensor y el balón. Deja el brazo libre cerca de tu cuerpo, sin empujar al rival."],
+      ["Levanta la vista", "Primero quieto, luego caminando.", "Empieza quieto y levanta la vista hacia un punto al frente. Luego repite caminando unos pasos. Si pierdes la pelota, baja el ritmo. Practica con las dos manos para salir por cualquiera de los lados."]
+    ]
+  },
+  {
+    "id": "pase-recepcion", "module": "tecnica", "level": "basico", "title": "Pase de pecho y recepción",
+    "intro": "Prepara las manos y entrega un pase que tu compañero pueda recibir sin perder el equilibrio.",
+    "prompt": "Tu compañero está quieto y la línea de pase está libre. ¿Dónde diriges el balón?", "options": ["A la altura de sus manos", "Por encima de su cabeza aunque no tenga espacio"], "answer": 0,
+    "feedback": "Apuntar a sus manos facilita una recepción controlada. Ajusta el pase si tu compañero está en movimiento.",
+    "scenes": [
+      ["Muestra un objetivo", "El receptor prepara las manos.", "Antes de pasar, mira si hay un defensor entre tú y tu compañero. El receptor muestra las manos y pide el balón. Empieza a poca distancia para controlar la dirección del pase."],
+      ["Pasa hacia sus manos", "Extiende los brazos hacia el receptor.", "Sostén el balón a la altura del pecho y extiende los brazos hacia las manos de tu compañero. Haz un pequeño paso hacia el objetivo si necesitas transferir peso y evita lanzar más fuerte de lo necesario."],
+      ["Recibe con control", "Amortigua el balón hacia el cuerpo.", "Quien recibe acompaña el balón hacia el pecho doblando un poco los codos. Desde una base equilibrada puede mirar antes de decidir. Practiquen alternando quién pasa y variando la distancia gradualmente."]
+    ]
+  },
+  {
+    "id": "tecnica-tiro-libre", "module": "tecnica", "level": "intermedio", "title": "Mecánica del tiro libre",
+    "intro": "Observa cómo se conectan los apoyos, la salida del balón y la terminación.",
+    "prompt": "¿Qué función tiene la mano de apoyo durante el lanzamiento?", "options": ["Empujar el balón junto con la mano de tiro", "Estabilizar el balón hasta que la mano de tiro lo suelte"], "answer": 1,
+    "feedback": "La mano de apoyo guía y estabiliza; el lanzamiento lo dirige la mano de tiro.",
+    "scenes": [
+      ["Parte equilibrado", "Elige una posición que puedas repetir.", "Colócate detrás de la línea con una base equilibrada. Orienta la mirada a un punto del aro y lleva la pelota a una posición cómoda. La mano de apoyo estabiliza el balón al costado."],
+      ["Coordina la salida", "Piernas y brazo se extienden con fluidez.", "Flexiona ligeramente las piernas. Después extiéndelas con el brazo de tiro en un gesto continuo. Deja salir el balón con la mano de tiro y permite que la muñeca termine el movimiento hacia el aro."],
+      ["Repite y observa", "Conserva el equilibrio al terminar.", "Mantén la terminación y revisa si tu cuerpo quedó estable. Practica cerca del aro si la distancia te obliga a empujar con las dos manos. Observa el gesto de varias repeticiones antes de cambiar un detalle."]
+    ]
+  },
+  {
+    "id": "entrada-derecha", "module": "tecnica", "level": "intermedio", "title": "Entrada con la mano derecha",
+    "intro": "Coordina la recogida, los dos apoyos y la finalización en el lado derecho del aro.",
+    "prompt": "En esta entrada con la mano derecha, ¿qué pie impulsa el salto?", "options": ["El pie izquierdo", "El pie derecho"], "answer": 0,
+    "feedback": "En esta variante apoyas derecho, después izquierdo, y despegas desde el pie izquierdo.",
+    "scenes": [
+      ["Acércate desde la derecha", "Recoge el balón antes de los dos apoyos.", "Avanza hacia el aro por el lado derecho. Para aislar el ejercicio, empieza caminando: recoge el balón antes de apoyar el pie derecho. Mantén el balón cerca del cuerpo y dirige la vista hacia el tablero."],
+      ["Derecho y luego izquierdo", "Salta desde el apoyo izquierdo.", "Después del apoyo derecho, coloca el pie izquierdo y úsalo para impulsarte hacia arriba. La rodilla derecha acompaña la subida. Coordina ese impulso con la mano derecha, que lleva el balón hacia el tablero."],
+      ["Finaliza suave", "Apunta al rincón superior derecho.", "Desde este ángulo, busca el rincón superior derecho del cuadrado del tablero. Suelta el balón suave y aterriza con control. Cuando puedas repetir la secuencia caminando, agrega un bote de entrada a ritmo lento."]
+    ]
+  },
+  {
+    "id": "cruce-cambio-ritmo", "module": "tecnica", "level": "avanzado", "title": "Cruce y cambio de ritmo",
+    "intro": "Combina un cambio de mano bajo con una aceleración cuando aparezca espacio.",
+    "prompt": "¿Cuándo aprovechas la aceleración después del cruce?", "options": ["Al salir hacia el espacio que dejó el defensor", "Antes de comprobar hacia dónde se movió el defensor"], "answer": 0,
+    "feedback": "El cruce abre la posibilidad de salir por el lado libre. La aceleración aprovecha ese espacio.",
+    "scenes": [
+      ["Haz que el defensor se defina", "Cambia el ritmo antes de cruzar.", "Acércate con espacio para ver al defensor. Reduce un poco el ritmo y amaga una salida con el cuerpo. Fíjate en si el defensor desplaza su peso o deja libre un lado para avanzar."],
+      ["Cruza por delante", "El balón pasa de una mano a la otra.", "Envía el balón por delante del cuerpo de una mano hacia la otra con un bote bajo. Mantén la mano encima o al costado del balón y desplaza el cuerpo hacia el lado de salida."],
+      ["Acelera hacia el espacio", "Protege el siguiente bote.", "Una vez que controles el cambio de mano, acelera hacia el espacio abierto. Usa el cuerpo para proteger la pelota. Practica primero con un cono y luego con un compañero que elija hacia dónde moverse."]
+    ]
+  },
+  {
+    "id": "cierre-defensivo", "module": "tecnica", "level": "avanzado", "title": "Cierre defensivo al tirador",
+    "intro": "Acorta la distancia y llega con equilibrio para poder responder a un tiro o una penetración.",
+    "prompt": "¿Cómo llegas si quieres presionar el tiro y seguir listo para moverte?", "options": ["Saltas hacia el tirador desde lejos", "Frenas con pasos más cortos y levantas una mano"], "answer": 1,
+    "feedback": "Un cierre controlado te permite disputar el tiro y reaccionar si el atacante decide penetrar.",
+    "scenes": [
+      ["Acorta la distancia", "Lee el pase hacia el tirador.", "Cuando el balón viaja hacia tu atacante, aprovecha ese tiempo para acercarte. Cubre rápido la primera parte de la distancia y conserva espacio suficiente para frenar antes de llegar a sus pies."],
+      ["Frena y muestra la mano", "Llega equilibrado, con pasos cortos.", "En los últimos apoyos usa pasos más cortos y mantén las rodillas flexionadas. Levanta una mano para disputar el tiro. Conserva el equilibrio y respeta el espacio de aterrizaje del tirador."],
+      ["Responde a lo que veas", "Quédate listo para deslizarte.", "Si el atacante baja el balón y decide penetrar, muévete lateralmente desde una base estable. Si lanza, disputa sin invadir su aterrizaje. Pídele a un compañero que alterne tiro y salida para practicar ambas lecturas."]
+    ]
+  },
+  {
+    "id": "espacios-tres", "module": "tactica", "level": "basico", "title": "Cómo ocupar espacios en 3 contra 3",
+    "intro": "Abre líneas de pase y deja un carril para atacar el aro.",
+    "prompt": "A1 inicia una penetración por el centro. ¿Qué pueden hacer quienes no tienen el balón?", "options": ["Acercarse los dos a A1", "Mantener separación y ofrecer líneas claras de pase"], "answer": 1,
+    "feedback": "Con separación hay un carril para penetrar y opciones para pasar si llega una ayuda.",
+    "scenes": [
+      ["Tres puntos separados", "Uno arriba y dos abiertos.", "En tres contra tres, el punto de partida puede ser un jugador arriba con el balón y otros dos abiertos. Fíjate en el espacio que queda en medio. Los tres pueden verse y hay opciones de pase."],
+      ["Deja el carril abierto", "El jugador con balón ataca el medio.", "A uno entra hacia el aro. Sus compañeros mantienen la separación para que el defensor que ayude tenga que dejar a alguien libre. Si dos atacantes se acercan al balón, sus defensores también llegan al mismo espacio."],
+      ["Da una línea de pase", "Muévete a un espacio visible.", "Si tu defensor gira la cabeza o tapa la primera línea de pase, ajusta tu posición sin ocupar el carril de la penetración. Observa cómo el compañero abierto vuelve a quedar visible para quien lleva el balón."]
+    ]
+  },
+  {
+    "id": "pase-y-corte", "module": "tactica", "level": "basico", "title": "Pase y corte",
+    "intro": "Pasa el balón, corta hacia el aro y lee si está disponible la devolución.",
+    "prompt": "A1 corta hacia el aro y D1 queda atrás. ¿Qué puede hacer A2 si la línea de pase está libre?", "options": ["Devolver el balón a A1", "Esperar a que D1 cierre el espacio"], "answer": 0,
+    "feedback": "La devolución aprovecha el espacio que abre el corte antes de que la defensa se reorganice.",
+    "scenes": [
+      ["Pasa al compañero abierto", "Mira el espacio antes de moverte.", "A uno tiene el balón arriba y pasa a A dos en el ala. Su defensor sigue la pelota un instante. Observa la distancia entre quien acaba de pasar, su defensor y el aro."],
+      ["Corta hacia el aro", "Cambia de ritmo al pasar.", "Después del pase, A uno cambia de ritmo y corta hacia el aro. A dos puede devolver el balón cuando el defensor quedó atrás y la línea de pase está libre. Sigue el momento de la devolución."],
+      ["Reubícate si no llega", "Sal hacia un espacio libre.", "Ahora el defensor llega y cierra el pase. En esa situación, A uno sale hacia un espacio libre. Así evita quedarse en la zona y A dos conserva el balón para buscar otra opción."]
+    ]
+  },
+  {
+    "id": "ayuda-y-recuperacion", "module": "tactica", "level": "intermedio", "title": "Ayuda y recuperación en defensa",
+    "intro": "Frena una penetración como segundo defensor y recupera cuando salga el pase.",
+    "prompt": "Tu compañero recupera al jugador con balón y sale un pase hacia el tuyo. ¿Qué haces?", "options": ["Regresas hacia tu atacante con un cierre controlado", "Te quedas con dos defensores sobre el balón anterior"], "answer": 0,
+    "feedback": "Volver al atacante que te corresponde reduce la posibilidad de un tiro libre de marca.",
+    "scenes": [
+      ["Ve el balón y tu marca", "Ubícate de modo que puedas reaccionar.", "Defiendes a un jugador sin balón. Ajusta tu posición para ver la pelota y a tu marca. Cuando el atacante con balón supera a su defensor, evalúa si puedes cerrar el camino hacia el aro."],
+      ["Presenta una ayuda", "Ocupa el carril antes del tiro.", "En esta jugada, el segundo defensor da un paso para ocupar el carril de la penetración. Su compañero gana tiempo para recuperar. La ayuda funciona cuando llega antes de que el atacante tenga el aro despejado."],
+      ["Recupera con el pase", "Regresa a tu marca con control.", "El balón sale hacia el lado débil. El defensor que ayudó regresa mientras viaja el pase. Acorta la distancia y frena al llegar para poder responder a un tiro o a una nueva penetración."]
+    ]
+  },
+  {
+    "id": "bloqueo-directo", "module": "tactica", "level": "intermedio", "title": "Bloqueo directo y continuación",
+    "intro": "Aprende el recorrido de quien usa el bloqueo y de quien continúa hacia el aro.",
+    "prompt": "El defensor sube a frenar al jugador con balón y queda libre la continuación. ¿Qué opción aparece?", "options": ["Pase al compañero que continúa hacia el aro", "Bote hacia el defensor que ya cerró el camino"], "answer": 0,
+    "feedback": "Si la línea queda libre, el pase encuentra al compañero antes de que la defensa cierre la continuación.",
+    "scenes": [
+      ["Prepara el bloqueo", "El bloqueador se establece antes del contacto.", "A dos se acerca al defensor de A uno y establece una posición legal de bloqueo. A uno espera a que su compañero esté colocado. Fíjate en el espacio que queda para usar el bloqueo."],
+      ["Usa el bloqueo", "Pasa cerca del compañero y levanta la vista.", "El jugador con balón pasa cerca del bloqueador para que el defensor deba rodearlo. A dos espera a que pase la acción del bloqueo y continúa hacia el aro. Mira cómo se separan los recorridos."],
+      ["Lee a los dos defensores", "Busca la continuación si queda libre.", "El defensor de A dos sube a frenar el bote. Si eso deja libre el camino de A dos y hay línea de pase, el balón puede ir a la continuación. Si aparece una ayuda, conserva el balón o busca a un compañero abierto."]
+    ]
+  },
+  {
+    "id": "leer-ayuda-lado-debil", "module": "tactica", "level": "avanzado", "title": "Penetrar y leer el lado débil",
+    "intro": "Reconoce cuándo la ayuda deja disponible un pase a una esquina y busca una segunda opción.",
+    "prompt": "La esquina recibe y el defensor más cercano llega desde el ala. ¿Qué conviene observar?", "options": ["Si se abrió un pase extra al ala", "Solo el aro, aunque el tiro ya esté disputado"], "answer": 0,
+    "feedback": "La rotación puede dejar libre al jugador de quien salió el defensor. La lectura depende de que el pase sea seguro.",
+    "scenes": [
+      ["Identifica el lado sin balón", "Mira la esquina opuesta.", "A uno inicia una penetración por el lado fuerte. A tres espera abierto en la esquina contraria. Antes de entrar, ubica a ese compañero y al defensor que podría desplazarse a proteger el aro."],
+      ["Detecta la ayuda", "El defensor de la esquina deja a su jugador.", "El defensor del lado débil se acerca a la zona para cerrar la penetración. Aparece una opción de pase hacia la esquina si no hay un defensor sobre la línea. Observa cómo cambia la decisión al llegar la ayuda."],
+      ["Lee la segunda rotación", "La esquina puede hacer el pase extra.", "La pelota llega a la esquina, pero otro defensor rota con velocidad. En vez de forzar un tiro, A tres mira si dejó libre al jugador del ala. Si la línea está libre, el pase extra aprovecha ese desajuste."]
+    ]
+  },
+  {
+    "id": "cambio-defensivo-bloqueo", "module": "tactica", "level": "avanzado", "title": "Cambio defensivo ante un bloqueo",
+    "intro": "Coordina un intercambio de marcas para que el balón y la continuación sigan cubiertos.",
+    "prompt": "Tu equipo acordó cambiar y tú tomas al jugador con balón. ¿A quién cubre tu compañero?", "options": ["Al jugador que colocó el bloqueo y continúa", "Al mismo jugador con balón que tú cubres"], "answer": 0,
+    "feedback": "Un cambio funciona cuando un defensor toma el balón y el otro toma al bloqueador.",
+    "scenes": [
+      ["Reconoce el bloqueo", "Avisa el lado y la cobertura.", "Cuando llega un bloqueador, el defensor que lo ve avisa a su compañero desde qué lado viene. En este ejemplo los dos defensores ya acordaron cambiar si el ataque usa el bloqueo."],
+      ["Reparte las dos marcas", "Uno toma balón; el otro al bloqueador.", "El defensor del bloqueador se coloca frente al jugador que sale con balón. Al mismo tiempo, el primer defensor cambia de marca y acompaña al jugador que continúa hacia el aro. Observa los dos recorridos juntos."],
+      ["Confirma y ajusta", "Sigue al nuevo atacante asignado.", "La pelota sigue fuera porque la continuación quedó cubierta. Cada defensor confirma su nueva marca con una indicación corta. Si aparece un desajuste, el equipo decide la ayuda según su cobertura acordada."]
+    ]
+  },
+  {
+    "id": "siguiente-jugada", "module": "psicologia", "level": "basico", "title": "Qué hacer después de un error",
+    "intro": "Practica una respuesta breve para volver a participar después de perder un balón o fallar.",
+    "prompt": "Pierdes un pase y el rival sale al contraataque. ¿Qué respuesta te ayuda durante la jugada?", "options": ["Quedarte parado explicando el error", "Volver a defender y guardar la revisión para una pausa"], "answer": 1,
+    "feedback": "Primero vuelve a una acción que puedas controlar. En una pausa puedes revisar el error sin perder otra posesión.",
+    "scenes": [
+      ["Reconoce lo que pasó", "Ubica la acción antes de corregirla.", "Pierdes un pase y el rival sale rápido. Es normal quedar frustrado. Identifica lo que ocurrió con palabras concretas, como se me fue el pase. El marcador y la jugada siguen en movimiento.", "Se me fue el pase"],
+      ["Vuelve a una acción", "Escoge algo que puedas hacer ahora.", "Usa una indicación breve, por ejemplo vuelve y marca. Corre de regreso, ubica al rival más cercano y avisa a tu compañero. Una instrucción concreta te da una tarea sobre la que sí puedes actuar.", "Vuelve y marca"],
+      ["Revisa en la pausa", "Busca un ajuste para la próxima.", "Cuando el juego se detenga, recuerda qué viste antes de pasar. Puedes elegir un ajuste sencillo, como mirar la línea de pase antes de soltar el balón. Practícalo en la siguiente oportunidad.", "Miro antes de pasar"]
+    ]
+  },
+  {
+    "id": "pedir-y-dar-informacion", "module": "psicologia", "level": "basico", "title": "Comunicación clara entre compañeros",
+    "intro": "Usa mensajes cortos que le indiquen a tu compañero qué está pasando y qué puede hacer.",
+    "prompt": "Ves un bloqueo que tu compañero no alcanza a ver. ¿Qué mensaje le entrega información a tiempo?", "options": ["¡Bloqueo a tu izquierda!", "¡Hazlo mejor!"], "answer": 0,
+    "feedback": "Nombrar la acción y el lado ayuda a reaccionar. El mensaje tiene más valor si llega antes del contacto.",
+    "scenes": [
+      ["Avisa lo que ves", "Entrega información antes de la acción.", "Defiendes lejos del balón y ves un bloqueo acercarse por la izquierda de tu compañero. Él mira al jugador con balón y quizás no lo ve. Avísale el tipo de acción y por qué lado viene.", "¡Bloqueo a tu izquierda!"],
+      ["Confirma una cobertura", "Usa la misma palabra con tu equipo.", "Tu compañero responde con la palabra acordada por el equipo. Un mensaje breve indica que escuchó y qué cobertura va a ejecutar. Practiquen las palabras en entrenamiento para que todos les den el mismo significado.", "¡Cambio!"],
+      ["Corrige con una pista", "Habla de una acción observable.", "Si el aviso llegó tarde, conversen en la pausa. Decir avísame cuando se acerque ayuda a preparar la siguiente jugada. Pídele que repita lo que entendió para comprobar que la instrucción fue clara.", "Avísame cuando se acerque"]
+    ]
+  },
+  {
+    "id": "rutina-tiro-presion", "module": "psicologia", "level": "intermedio", "title": "Rutina de tiro libre bajo presión",
+    "intro": "Construye una rutina breve que puedas repetir cuando cambie el marcador o el ruido.",
+    "prompt": "Con poco margen en el marcador, ¿en qué te conviene poner la atención antes de lanzar?", "options": ["En tu rutina y el punto del aro que elegiste", "En lo que dirán si fallas"], "answer": 0,
+    "feedback": "Una pista que puedas ejecutar, como fijar la vista en un punto del aro, concentra la atención en el gesto.",
+    "scenes": [
+      ["Prepara una rutina", "Elige un orden breve y repetible.", "Queda poco tiempo y tienes dos tiros libres. Antes de recibir, acomoda tus apoyos. Una vez con el balón, haz tu rutina habitual: por ejemplo, un bote, mira el aro y lanza dentro del tiempo permitido.", "Un bote, miro y lanzo"],
+      ["Usa una palabra ancla", "Escoge una indicación de la tarea.", "Con ruido o presión es fácil pensar en el resultado. Usa una frase corta que te sirva, como mira el aro. Elige una sola pista en vez de corregir varias cosas a la vez justo antes del lanzamiento.", "Mira el aro"],
+      ["Ensáyala con contexto", "Mantén el orden aunque cambie el entorno.", "Prueba la misma rutina al final de un ejercicio o con un marcador simulado. Observa si la puedes mantener con naturalidad. Si se vuelve difícil de repetir, simplifica el orden durante el próximo entrenamiento.", "Misma secuencia"]
+    ]
+  },
+  {
+    "id": "recibir-correccion", "module": "psicologia", "level": "intermedio", "title": "Convertir una corrección en una acción",
+    "intro": "Transforma una observación del entrenador en algo concreto que puedas probar.",
+    "prompt": "El entrenador dice que estás cerrando muy tarde. ¿Qué pregunta te ayuda a practicar un ajuste?", "options": ["¿Qué señal me indica cuándo arrancar?", "¿Por qué siempre me corrigen solo a mí?"], "answer": 0,
+    "feedback": "Pedir la señal aclara cuándo actuar. Puedes probar el cambio en la siguiente repetición.",
+    "scenes": [
+      ["Escucha el detalle", "Identifica el momento que se puede cambiar.", "En una pausa el entrenador te dice que tu cierre llega tarde. Repite lo que entendiste: el tirador recibe con tiempo porque empiezas a moverte tarde. Así pueden revisar si hablaron de la misma acción.", "¿Se trata de mi salida?"],
+      ["Pide una señal", "Elige un ajuste observable.", "Pregunta qué señal te indica cuándo arrancar. El entrenador sugiere mirar el momento en que el pase sale. Ahora tienes una indicación concreta para probar, en vez de quedarte solo con la idea de mejorar.", "Sal cuando viaja el pase"],
+      ["Prueba y comprueba", "Revisa el ajuste después de intentarlo.", "En la siguiente repetición, inicia el cierre mientras viaja el balón y frena antes de llegar. En otra pausa pregunta si la distancia cambió. Conserva el ajuste si te permite llegar con equilibrio.", "¿Llegué con control?"]
+    ]
+  },
+  {
+    "id": "roles-cierre-partido", "module": "psicologia", "level": "avanzado", "title": "Acordar roles en un cierre de partido",
+    "intro": "Ensaya cómo confirmar una responsabilidad y una alternativa cuando queda poco tiempo.",
+    "prompt": "En un tiempo muerto acordaron una jugada de saque. ¿Qué confirmas antes de volver?", "options": ["Solo quién va a anotar", "Mi tarea y la alternativa si la primera opción se cierra"], "answer": 1,
+    "feedback": "Confirmar tu tarea y una alternativa permite que todos actúen con el mismo plan cuando cambie la defensa.",
+    "scenes": [
+      ["Ubica la situación", "Mira el reloj y escucha el plan.", "En un tiempo muerto quedan doce segundos y tu equipo repone desde un costado. Antes de volver, ubica quién saca, qué espacio puedes usar y hacia dónde empieza la primera opción de la jugada.", "Quedan doce segundos"],
+      ["Confirma tu tarea", "Repite el plan en una frase.", "Di en voz alta tu responsabilidad: corto al aro y salgo a la esquina si me cierran. Tu compañero puede confirmar dónde te buscará. Un acuerdo corto reduce la cantidad de instrucciones que deben recordar.", "Corto y abro a la esquina"],
+      ["Aplica la alternativa", "Mantén la comunicación si cambia la defensa.", "Cuando vuelven, la defensa cierra el primer corte. El equipo activa la opción que acordó y conserva espacio para el pase. Después del partido, revisen qué información debían confirmar y qué instrucción sobró.", "Vamos a la segunda opción"]
+    ]
+  },
+  {
+    "id": "desacuerdo-en-equipo", "module": "psicologia", "level": "avanzado", "title": "Resolver un desacuerdo en cancha",
+    "intro": "Usa una pausa para revisar qué vio cada persona y acordar una respuesta aplicable.",
+    "prompt": "Dos compañeros interpretaron distinto una cobertura. ¿Qué ayuda a resolverlo en la pausa?", "options": ["Revisar qué vio cada uno y acordar una señal corta", "Encontrar rápidamente a quién culpar"], "answer": 0,
+    "feedback": "Compartir lo que vio cada uno facilita un acuerdo observable que pueden probar en la siguiente posesión.",
+    "scenes": [
+      ["Nombra el hecho", "Describe la jugada sin juicios personales.", "Dos compañeros siguieron al jugador con balón y el bloqueador quedó libre. Al detenerse el juego, describe la acción concreta. Decir los dos fuimos al balón abre una conversación que el equipo puede resolver.", "Los dos fuimos al balón"],
+      ["Escucha la otra lectura", "Pregunta qué aviso se escuchó.", "Uno creyó que había cambio y el otro esperaba recuperar. Pregunta qué señal escuchó cada uno. Si existe una indicación del entrenador, vuelvan al acuerdo original para aclarar cómo van a cubrir la acción.", "¿Escuchaste cambio o sigue?"],
+      ["Acuerden una señal", "Confirmen qué hará cada persona.", "Elijan el mensaje que usarán al ver el próximo bloqueo y confirmen quién se queda con cada atacante. Después de probarlo, revisen si el aviso llegó a tiempo. Así la conversación termina con una acción concreta.", "Aviso y confirmamos la marca"]
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "BasketIQ",
+    "slug": "basketiq",
+    "scheme": "basketiq",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/basketiq-icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-sharing",
+      "expo-video",
+      "expo-sqlite"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/basketiq-favicon.png",
+      "output": "single"
+    }
+  }
+}

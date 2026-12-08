@@ -1,0 +1,103 @@
+{
+  "source": "NeuroClass · Psicología deportiva. Habilidades psicológicas y técnicas de intervención",
+  "cards": [
+    {
+      "id": "bienestar-y-rendimiento",
+      "title": "Rendimiento, bienestar y continuidad",
+      "pages": "8–12",
+      "tags": ["cansancio", "agotamiento", "exigencia", "disfrutar", "abandonar", "bienestar", "seguir entrenando", "rendimiento"],
+      "body": "El manual aplica la preparación mental a la formación y a la competición. Relaciona la continuidad con el entorno, la comunicación y la motivación, y el rendimiento con factores físicos, técnicos, emocionales y sociales. También aborda beneficios de la actividad y riesgos de una exigencia excesiva. En básquet, pregunta qué cambió entre entrenamientos, partido y descanso antes de interpretar una caída en el rendimiento. Si el problema se repite solo bajo una demanda concreta, acuerda una tarea de cancha alcanzable y revisa cómo se sintió al practicarla. Los problemas de salud, sueño o alimentación que persisten corresponden a un profesional."
+    },
+    {
+      "id": "liderazgo-y-rol",
+      "title": "Liderazgo situacional y claridad del rol",
+      "pages": "14–17",
+      "tags": ["banca", "banquillo", "suplente", "minutos", "metan", "titular", "capitán", "liderazgo", "rol", "entrenador"],
+      "body": "El manual vincula liderazgo, comunicación y motivación. El estilo de dirección puede variar con la situación, las características del entrenador y las del equipo. Distingue la conducta que la situación requiere, la que los jugadores prefieren y la que observan. El líder da ejemplo, aclara el rumbo, mantiene acuerdos y da espacio para aportar. En básquet, si alguien juega pocos minutos, pregunta si ya recibió feedback sobre qué se espera de su rol. Si falta claridad, sugiere pedir en privado una conducta observable que pueda mejorar, por ejemplo cómo comunicarse en defensa. Acuerden una oportunidad para demostrarla y una forma de revisarla. Evita atribuir motivos al entrenador o prometer más minutos."
+    },
+    {
+      "id": "comunicacion-y-feedback",
+      "title": "Comunicación, escucha y feedback",
+      "pages": "17–19",
+      "tags": ["comunicación", "escuchar", "feedback", "corrección", "discusión", "gritos", "desacuerdo", "compañero", "bloqueo", "cobertura"],
+      "body": "El manual describe comunicación verbal y corporal y sus funciones de informar, motivar, dar feedback y cohesionar. Recomienda adaptar palabras y tono a la experiencia, el tamaño y la situación del grupo, mantener mensajes claros y facilitar que otros hablen. En básquet, durante la posesión usa un aviso breve que informe de lo que pasa, como indicar el lado de un bloqueo. En la pausa, describe lo que viste, pregunta qué escuchó tu compañero y acuerden una palabra y una responsabilidad. Para recibir una corrección, repítela en tus propias palabras y confirma en qué señal de juego debes actuar. Después de repetir, verifica si ambos vieron el mismo cambio."
+    },
+    {
+      "id": "clima-de-aprendizaje",
+      "title": "Clima de aprendizaje y respuesta al error",
+      "pages": "20–22",
+      "tags": ["clima", "perder", "derrota", "errores", "castigo", "premio", "comparación", "presión del equipo", "entusiasmo"],
+      "body": "El manual diferencia la motivación que el entrenador transmite directamente de los cambios en el entorno que facilitan que el jugador se comprometa. Contrasta un clima centrado en esfuerzo y mejora con otro centrado en comparación y resultado. En básquet, define qué práctica vas a reconocer aunque el equipo pierda, por ejemplo hablar antes de una ayuda o volver a defender tras fallar. En un partido de práctica, revisa si la conducta apareció en varias posesiones. La competencia puede ser un desafío útil cuando el objetivo de aprendizaje está claro y los compañeros tienen espacio para participar."
+    },
+    {
+      "id": "motivacion-y-pertenencia",
+      "title": "Motivación, sentido y pertenencia",
+      "pages": "31–34",
+      "tags": ["desmotivado", "desmotivación", "ganas", "aburrido", "motivación", "pertenecer", "afiliación", "equipo", "compararme"],
+      "body": "El manual describe motivos como disfrutar, aprender, sentirse competente, participar o pertenecer al grupo. Presenta la búsqueda de éxito y la evitación del fracaso, y diferencia el interés por la propia actividad de incentivos externos que pueden percibirse como presión o adquirir un sentido personal. En básquet, pregunta qué le gustaría recuperar al jugador, como disfrutar con el equipo, mejorar una habilidad o competir con confianza. A partir de eso, acuerden un objetivo para la próxima práctica, una variante del ejercicio que pueda elegir y una forma de reconocer avance. Si le pesa la comparación, revisa su propia evolución en una acción concreta."
+    },
+    {
+      "id": "cambiar-el-foco",
+      "title": "Cuatro formas de dirigir la atención",
+      "pages": "24–26",
+      "tags": ["atención", "mirada", "foco", "escaneo", "panorama", "transición", "decidir", "amplitud", "nideffer", "focalizar"],
+      "body": "El manual distingue amplitud y dirección del foco. Aplicado al básquet, un foco externo amplio permite leer balón, espacios y ayudas en transición. Un foco externo estrecho sirve para fijar un punto del aro antes del tiro. Un foco interno amplio ayuda a ordenar el plan durante un tiempo muerto. Un foco interno estrecho permite ensayar mentalmente una señal breve antes de ejecutar. La atención depende de la persona, la tarea y el ambiente, y combina procesos automáticos y deliberados. Pregunta en qué momento pierde el foco y practica el cambio de mirada o de señal que pide esa jugada."
+    },
+    {
+      "id": "distracciones-y-reenfoque",
+      "title": "Distracciones y retorno a la jugada",
+      "pages": "27–28, 41–42",
+      "tags": ["distracción", "desconcentro", "pierdo el foco", "ruido", "público", "árbitro", "cobro", "fallo", "siguiente jugada", "concentración"],
+      "body": "El manual separa distractores internos, como pensamientos o preocupación, de los externos, como ruido, árbitros o rivales. Algunos son dominantes y otros aparecen y desaparecen. Para recuperar la atención, elige una señal útil del momento. En básquet, después de un error o un cobro identifica balón y marca. En un tiro libre vuelve al punto del aro. Practica primero con una consigna clara y añade un solo distractor de forma gradual. Evalúa si la señal se usó, además del resultado. El manual menciona Stroop y Toulouse como tareas de atención. Para esta guía, prioriza señales de cancha y deja la interpretación de pruebas a profesionales."
+    },
+    {
+      "id": "presion-y-activacion",
+      "title": "Presión competitiva y activación",
+      "pages": "29–30",
+      "tags": ["ansiedad", "estrés", "nervios", "nervioso", "presión", "tensión", "acelerado", "me apuro", "marcador", "final"],
+      "body": "El manual distingue la respuesta de ansiedad ante una situación de la tendencia a percibir situaciones como amenazantes, y describe el estrés como una diferencia entre la demanda y los recursos percibidos. En una escena deportiva, pregunta si el jugador nota primero pensamientos sobre el resultado, tensión corporal o apuro al actuar. Para pensamientos distractores, dirige la atención a un objetivo visible. Para apuro, ensaya una secuencia breve y conocida. Practica con un marcador simulado o al final de una serie. Comprueba si sostuvo la rutina. Usa las sensaciones que cuenta el jugador como contexto de práctica. La evaluación clínica corresponde a un profesional."
+    },
+    {
+      "id": "confianza-en-la-tarea",
+      "title": "Autoconfianza y capacidad percibida",
+      "pages": "30, 37–38",
+      "tags": ["confianza", "autoconfianza", "autoeficacia", "inseguro", "dudo", "miedo a fallar", "evito tirar", "me escondo"],
+      "body": "El manual distingue la confianza general de la autoeficacia, que es la percepción de poder realizar una tarea concreta. Propone centrar el éxito en metas de ejecución y ensayar las situaciones donde se pierde confianza. En básquet, pregunta qué acción dejó de intentar, como ofrecer una línea de pase o tirar con espacio. Elige una versión alcanzable para el próximo 2 contra 2. Haz que el jugador recuerde una ejecución previa, pruebe la acción y registre si se animó a hacerla cuando apareció la oportunidad. Vuelve a ajustar la dificultad según lo que ocurrió."
+    },
+    {
+      "id": "tension-y-preparacion",
+      "title": "Reconocer tensión y preparar la ejecución",
+      "pages": "36–37",
+      "tags": ["relajación", "relajar", "respiración", "respirar", "hombros", "tensión muscular", "activación", "prepartido", "tiro libre"],
+      "body": "El manual presenta la relajación progresiva de Jacobson como un entrenamiento para distinguir tensión y relajación, aprender en un lugar tranquilo y comparar sensaciones antes y después. Adaptación educativa para básquet: en una pausa de entrenamiento, nota hombros y manos, suelta la tensión y acomoda tus apoyos antes de un tiro libre. Luego usa una señal de la tarea que ya hayas practicado. Prueba primero fuera de competencia y pregúntate si conservaste la preparación sin apurarte. Las técnicas completas de intervención se reservan a un profesional."
+    },
+    {
+      "id": "ensayo-mental",
+      "title": "Visualización realista de una jugada",
+      "pages": "37–38",
+      "tags": ["visualización", "visualizar", "imaginar", "ensayo mental", "antes del partido", "primera posesión", "tiro libre", "entrada"],
+      "body": "El manual propone representar mentalmente una situación con detalles del entorno, objetos, movimiento y percepción del propio cuerpo. Sirve para ensayar la atención, el gesto y cómo responder a dificultades. En básquet, imagina desde tu perspectiva cómo se ven el aro y los compañeros, cómo recibes y qué decides. Incluye un obstáculo probable, como una primera opción cerrada o un tiro fallado, y ensaya cómo continúas. Después simula la misma situación en cancha y revisa si reconociste la señal y pudiste tomar la decisión prevista."
+    },
+    {
+      "id": "autodialogo-realista",
+      "title": "Autodiálogo realista después de un error",
+      "pages": "38–40",
+      "tags": ["autodiálogo", "pensamiento", "todos", "siempre", "nunca", "soy malo", "no sirvo", "fracaso", "frustración", "culpa"],
+      "body": "El manual explica cómo detectar pensamientos automáticos y formular alternativas verificables y útiles para actuar. Sus ideas incluyen esfuerzo realista, disfrute, elección, competencia sana, aprendizaje, presente, colaboración, aceptación y sinceridad. Adaptación para básquet: pregunta qué se dijo exactamente después de fallar, separa el hecho de la conclusión y elige una acción. Si la frase fue «siempre arruino todo», el hecho puede ser «fallé un pase» y la señal deportiva «miro la línea antes de soltar». El objetivo es poder probar esa señal en la próxima posesión y revisar qué cambió."
+    },
+    {
+      "id": "metas-de-ejecucion",
+      "title": "Metas de ejecución medibles",
+      "pages": "30, 43",
+      "tags": ["meta", "metas", "objetivos", "progreso", "evaluar", "mejorar", "minutos", "constancia", "confianza", "entrenamiento"],
+      "body": "El manual propone objetivos explícitos, observables, formulados en positivo, exigentes y alcanzables. Vincula los objetivos de corto, mediano y largo plazo, y recomienda dar peso a la ejecución frente al resultado. En básquet, convierte «quiero jugar más» en una acción controlable acordada con el entrenador, como avisar a tiempo en tres de cuatro bloqueos en el próximo entrenamiento. En dos semanas, revisa si la señal aparece durante un juego reducido. Los minutos son un resultado influido por otras decisiones. Evalúa el compromiso por la conducta que se puede observar."
+    },
+    {
+      "id": "progresion-y-seguimiento",
+      "title": "Practicar de menor a mayor presión",
+      "pages": "36, 41–43",
+      "tags": ["progresión", "simular", "rutina", "seguimiento", "próximo entrenamiento", "transferencia", "dificultad", "partido"],
+      "body": "El manual plantea aprender la habilidad fuera de competición, trasladarla a situaciones cercanas al juego y revisar el objetivo. Aplicación para principiantes e intermedios: elegir una señal en un momento tranquilo, ensayarla en un ejercicio simple, añadir un distractor o marcador y probarla en 3x3 o 5x5. Comparar en qué nivel se sostuvo la acción con un registro simple de oportunidades y ejecuciones. Si falla bajo presión, reduce una dificultad y vuelve a probar antes de agregar otra. Incluye al entrenador cuando haga falta observar el cambio."
+    }
+  ]
+}

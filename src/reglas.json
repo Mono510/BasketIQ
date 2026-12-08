@@ -1,0 +1,833 @@
+[
+  {
+    "id": "basico",
+    "name": "Básico",
+    "description": "Cancha, marcador y primeras decisiones con el balón.",
+    "topics": [
+      {
+        "id": "ubicate-en-la-cancha",
+        "title": "Ubícate en la cancha",
+        "format": "5x5",
+        "reference": "Arts. 2 y 23",
+        "information": "La cancha FIBA mide 28 metros de largo y 15 de ancho. Las líneas laterales marcan los bordes largos y las líneas de fondo cierran los extremos. En el centro están la línea central y el círculo central.",
+        "example": "Las líneas de los bordes quedan fuera del terreno. Si sostienes el balón y tu zapatilla pisa la línea lateral, el balón queda fuera.",
+        "quiz": {
+          "prompt": "Tienes el balón en las manos y pisas la línea lateral. ¿Qué cobra el árbitro?",
+          "options": [
+            "Balón fuera",
+            "Salto entre dos",
+            "El juego continúa"
+          ],
+          "correct": 0,
+          "explanation": "La línea lateral está fuera del terreno. Al tocarla mientras sostienes el balón, lo haces salir."
+        }
+      },
+      {
+        "id": "equipo-y-objetivo",
+        "title": "Equipos, aros y objetivo",
+        "format": "5x5",
+        "reference": "Arts. 1, 4 y 9",
+        "information": "En 5 contra 5 juegan cinco personas por equipo en la cancha al comenzar el partido. Cada equipo ataca un aro y defiende el otro. Gana el equipo que acumula más puntos al finalizar.",
+        "example": "Los equipos intercambian los aros que atacan para la segunda mitad. Reconocer tu aro te ayuda a orientarte cuando recuperas el balón.",
+        "quiz": {
+          "prompt": "¿Qué debe hacer tu equipo para ganar al finalizar el partido?",
+          "options": [
+            "Registrar menos faltas",
+            "Ganar el último cuarto",
+            "Tener más puntos que el rival"
+          ],
+          "correct": 2,
+          "explanation": "El resultado se define por el marcador acumulado del partido."
+        }
+      },
+      {
+        "id": "valor-canastas",
+        "title": "Canastas de 1, 2 y 3 puntos",
+        "format": "5x5",
+        "reference": "Art. 16",
+        "information": "Un tiro libre convertido vale 1 punto. Una canasta de campo vale 2 desde la zona de dos o 3 desde la zona de tres. El valor depende del lugar desde donde se lanza.",
+        "example": "Un libre y un triple convertidos suman cuatro puntos al marcador de ese equipo.",
+        "quiz": {
+          "prompt": "¿Cuántos puntos suma un tiro libre convertido?",
+          "options": [
+            "Tres",
+            "Uno",
+            "Dos"
+          ],
+          "correct": 1,
+          "explanation": "Cada tiro libre convertido suma un punto."
+        }
+      },
+      {
+        "id": "linea-triple",
+        "title": "La línea del triple",
+        "format": "5x5",
+        "reference": "Arts. 2, 11 y 16",
+        "information": "El arco separa las zonas de dos y tres puntos. La línea del arco pertenece a la zona de dos. Cuando saltas para lanzar, tu ubicación se determina por el lugar que tocabas al despegar.",
+        "example": "Si despegas desde la zona de tres y aterrizas dentro después de soltar el balón, la canasta sigue valiendo tres.",
+        "quiz": {
+          "prompt": "Conviertes un lanzamiento que iniciaste pisando la línea del triple. ¿Cuánto vale?",
+          "options": [
+            "Tres puntos",
+            "Dos puntos",
+            "Un punto"
+          ],
+          "correct": 1,
+          "explanation": "Pisar la línea al iniciar el lanzamiento te ubica en la zona de dos."
+        }
+      },
+      {
+        "id": "cuartos-y-prorroga",
+        "title": "Cuartos y prórroga",
+        "format": "5x5",
+        "reference": "Art. 8",
+        "information": "Un partido FIBA tiene cuatro cuartos de 10 minutos de juego. El reloj de juego mide el tiempo del cuarto. El reloj de lanzamiento mide el tiempo disponible para intentar un tiro.",
+        "example": "Si el marcador termina empatado después del cuarto período, se juega una prórroga de cinco minutos. Se repite si persiste el empate.",
+        "quiz": {
+          "prompt": "El cuarto período termina con el marcador 62–62. ¿Qué sigue?",
+          "options": [
+            "Una prórroga de cinco minutos",
+            "Un tiro libre para cada equipo",
+            "Una posesión de 24 segundos"
+          ],
+          "correct": 0,
+          "explanation": "Se juega una prórroga de cinco minutos. El partido necesita un ganador."
+        }
+      },
+      {
+        "id": "control-balon",
+        "title": "Control del balón",
+        "format": "5x5",
+        "reference": "Art. 14",
+        "information": "Un equipo adquiere control cuando una de sus personas sostiene o bota un balón vivo, o lo tiene a disposición. El control del equipo continúa durante un pase entre compañeros.",
+        "example": "El control termina si el rival lo obtiene, si el balón se vuelve muerto o cuando el balón sale de la mano en un lanzamiento de campo o tiro libre.",
+        "quiz": {
+          "prompt": "A1 pasa el balón a A2. El pase aún está en el aire. ¿Qué ocurre con el control del equipo A?",
+          "options": [
+            "Pasa al equipo B",
+            "Termina hasta que A2 lo recibe",
+            "Continúa durante el pase"
+          ],
+          "correct": 2,
+          "explanation": "El pase entre compañeros mantiene el control del equipo."
+        }
+      },
+      {
+        "id": "jugar-con-las-manos",
+        "title": "Jugar con las manos",
+        "format": "5x5",
+        "reference": "Art. 13",
+        "information": "En básquet puedes pasar, lanzar, botar o palmear el balón con las manos. Patearlo a propósito, bloquearlo de forma intencional con la pierna o golpearlo con el puño son infracciones.",
+        "example": "Si un pase rebota accidentalmente en el pie de un jugador, ese contacto por sí solo permite que la jugada continúe.",
+        "quiz": {
+          "prompt": "Un pase toca accidentalmente el pie de un defensor sin que este intente bloquearlo. ¿Qué ocurre?",
+          "options": [
+            "El contacto por sí solo permite seguir",
+            "Se cobra pie en todos los casos",
+            "Se concede un tiro libre"
+          ],
+          "correct": 0,
+          "explanation": "La infracción con el pie o la pierna exige una acción intencional."
+        }
+      },
+      {
+        "id": "inicio-y-fin-del-bote",
+        "title": "Inicio y fin del bote",
+        "format": "5x5",
+        "reference": "Art. 24",
+        "information": "El bote empieza cuando controlas el balón, lo envías al suelo y lo vuelves a tocar antes que otro jugador. Puedes usar una mano y cambiar a la otra durante el mismo bote.",
+        "example": "El bote termina cuando tocas el balón con ambas manos a la vez o dejas que repose en una o ambas manos.",
+        "quiz": {
+          "prompt": "¿Qué acción termina un bote?",
+          "options": [
+            "Cambiar la mano que bota",
+            "Tomar el balón con ambas manos",
+            "Mirar hacia el aro mientras botas"
+          ],
+          "correct": 1,
+          "explanation": "Al tomarlo con ambas manos terminas el bote y puedes pasar o lanzar."
+        }
+      },
+      {
+        "id": "doble-bote",
+        "title": "Doble bote",
+        "format": "5x5",
+        "reference": "Art. 24",
+        "information": "Si terminas de botar y vuelves a iniciar el bote sin que ocurra una excepción, el árbitro cobra doble bote. Una pérdida de control por un lanzamiento, un toque rival o un pase o pérdida que toca a otro jugador puede permitir volver a botar.",
+        "example": "Cuando recoges el balón con ambas manos y lo conservas, normalmente debes elegir entre pasar o lanzar.",
+        "quiz": {
+          "prompt": "Botas, recoges el balón con ambas manos y vuelves a botarlo sin intervención de otro jugador. ¿Qué se cobra?",
+          "options": [
+            "Pasos",
+            "Falta personal",
+            "Doble bote"
+          ],
+          "correct": 2,
+          "explanation": "El primer bote terminó cuando recogiste el balón y luego iniciaste un segundo bote."
+        }
+      },
+      {
+        "id": "ultimo-toque",
+        "title": "Balón fuera y último toque",
+        "format": "5x5",
+        "reference": "Arts. 17, 22 y 23",
+        "information": "El balón queda fuera cuando toca el suelo fuera del terreno, una línea de límite o a alguien que está fuera. En una salida ordinaria importa quién fue la última persona en tocarlo antes de que saliera.",
+        "example": "Si el balón sale después de que un defensor desvíe tu pase, tu equipo recibe el saque.",
+        "quiz": {
+          "prompt": "Tu pase roza a un defensor y luego sale por el lateral. ¿Quién saca?",
+          "options": [
+            "El equipo del defensor",
+            "Quien llegue primero al balón",
+            "Tu equipo"
+          ],
+          "correct": 2,
+          "explanation": "El último toque fue del defensor, así que repone el equipo contrario."
+        }
+      },
+      {
+        "id": "saque-de-fondo",
+        "title": "Saque y reinicio tras canasta",
+        "format": "5x5",
+        "reference": "Art. 17",
+        "information": "Después de una canasta válida de juego o del último tiro libre convertido, el rival repone desde detrás de la línea de fondo del aro donde se anotó. En ese reinicio el jugador puede desplazarse detrás de esa línea.",
+        "example": "En un saque, el jugador dispone de cinco segundos para soltar el balón desde que lo tiene a disposición.",
+        "quiz": {
+          "prompt": "Tu equipo encesta una canasta de juego. ¿Dónde repone el rival en el reinicio habitual?",
+          "options": [
+            "Desde detrás de la línea de fondo donde anotaste",
+            "Desde la línea central",
+            "Desde el costado de la mesa"
+          ],
+          "correct": 0,
+          "explanation": "Tras una canasta válida, el rival repone desde detrás de la línea de fondo de ese aro."
+        }
+      },
+      {
+        "id": "tiro-libre",
+        "title": "Cómo se ejecuta un tiro libre",
+        "format": "5x5",
+        "reference": "Art. 44",
+        "information": "Quien lanza un libre se ubica detrás de la línea de tiro libre, dentro del semicírculo. Tiene cinco segundos para soltarlo desde que el árbitro le pone el balón a disposición.",
+        "example": "La persona que tira espera a que el balón entre o toque el aro antes de tocar la línea de tiro libre o entrar en la zona restringida.",
+        "quiz": {
+          "prompt": "¿Cuánto tiempo tienes para soltar un tiro libre desde que recibes el balón para lanzarlo?",
+          "options": [
+            "Ocho segundos",
+            "Cinco segundos",
+            "Veinticuatro segundos"
+          ],
+          "correct": 1,
+          "explanation": "El límite del lanzamiento del tiro libre es de cinco segundos."
+        }
+      },
+      {
+        "id": "balon-vivo-y-muerto",
+        "title": "Balón vivo y balón muerto",
+        "format": "5x5",
+        "reference": "Art. 10",
+        "information": "El balón está vivo cuando el árbitro lo suelta en el salto inicial o lo pone a disposición para un saque o tiro libre. Normalmente se vuelve muerto tras una canasta válida, un silbato que detiene el juego o el final de un período.",
+        "example": "Si la señal de fin del cuarto suena con un lanzamiento de campo ya en el aire, la canasta puede contar si el balón entra y se cumplen las condiciones de la regla.",
+        "quiz": {
+          "prompt": "La señal de fin de cuarto suena después de que el balón salió de la mano en un tiro válido. ¿Qué puede pasar?",
+          "options": [
+            "La canasta puede contar si el lanzamiento entra",
+            "El lanzamiento se anula en todos los casos",
+            "El lanzamiento pasa a valer un punto"
+          ],
+          "correct": 0,
+          "explanation": "Un tiro en el aire al sonar la señal de fin del cuarto puede completar su trayectoria y contar."
+        }
+      },
+      {
+        "id": "inicio-y-descansos",
+        "title": "Inicio y descansos entre cuartos",
+        "format": "5x5",
+        "reference": "Arts. 8, 9 y 12",
+        "information": "El primer cuarto empieza con un salto entre dos. Los demás cuartos y las prórrogas empiezan con un saque desde la línea central, del lado opuesto a la mesa, según la posesión alterna.",
+        "example": "Entre primer y segundo cuarto y entre tercero y cuarto hay dos minutos de intervalo. El descanso de mitad de partido dura quince minutos. También hay un intervalo de dos minutos antes de cada prórroga.",
+        "quiz": {
+          "prompt": "Tras el descanso de quince minutos, ¿cómo se inicia el tercer cuarto?",
+          "options": [
+            "Con un salto entre dos",
+            "Con un tiro libre para cada equipo",
+            "Con un saque de posesión alterna desde la línea central"
+          ],
+          "correct": 2,
+          "explanation": "El salto entre dos abre el primer cuarto. El tercer cuarto comienza con el saque que indica la posesión alterna."
+        }
+      },
+      {
+        "id": "arbitros-y-mesa",
+        "title": "Árbitros y mesa de control",
+        "format": "5x5",
+        "reference": "Arts. 46–51",
+        "information": "Los árbitros dirigen el juego, señalan infracciones y faltas y comunican cómo se reanuda. En la mesa se registran puntos, faltas, tiempos muertos y la flecha de posesión alterna.",
+        "example": "El cronometrador controla el tiempo de juego y el operador del reloj de lanzamiento controla el tiempo de posesión. Por eso puedes ver dos relojes con cuentas distintas.",
+        "quiz": {
+          "prompt": "¿Quién se encarga del reloj de lanzamiento?",
+          "options": [
+            "El capitán del equipo que ataca",
+            "El operador del reloj de lanzamiento en la mesa",
+            "Quien realiza el saque"
+          ],
+          "correct": 1,
+          "explanation": "La mesa tiene un operador encargado del reloj de lanzamiento, aparte del cronometrador del tiempo de juego."
+        }
+      }
+    ]
+  },
+  {
+    "id": "fundamentos",
+    "name": "Fundamentos",
+    "description": "Pivote, infracciones, reinicios y relojes.",
+    "topics": [
+      {
+        "id": "pie-de-pivote",
+        "title": "Pie de pivote",
+        "format": "5x5",
+        "reference": "Art. 25",
+        "information": "Al recibir el balón con ambos pies en el suelo, cuando levantas uno, el que queda apoyado pasa a ser tu pie de pivote. Puedes girar dando pasos con el otro pie mientras mantienes el punto de apoyo.",
+        "example": "Para empezar a botar, el balón debe salir de la mano antes de que levantes el pie de pivote. Para pasar o lanzar puedes despegar el pivote si sueltas el balón antes de volver a apoyar un pie.",
+        "quiz": {
+          "prompt": "Estás detenido con el balón. ¿Qué debes hacer primero para empezar el bote?",
+          "options": [
+            "Levantar el pie de pivote",
+            "Saltar y volver a apoyar",
+            "Soltar el balón"
+          ],
+          "correct": 2,
+          "explanation": "Al iniciar el bote debes soltar el balón antes de levantar el pivote."
+        }
+      },
+      {
+        "id": "pasos-en-movimiento",
+        "title": "Pasos al recibir en movimiento",
+        "format": "5x5",
+        "reference": "Art. 25",
+        "information": "Al recibir en movimiento o terminar el bote, puedes dar hasta dos pasos para detenerte, pasar o lanzar. El primer paso es el primer apoyo que ocurre después de obtener control del balón.",
+        "example": "Si recibes mientras avanzas y vas a iniciar el bote, suelta el balón antes del segundo paso. El momento de obtener control decide qué apoyos cuentan.",
+        "quiz": {
+          "prompt": "Recibes el balón corriendo. ¿Cuándo empieza a contar el primer paso?",
+          "options": [
+            "Con el primer apoyo después de controlar el balón",
+            "Con el último apoyo antes de recibir",
+            "Cuando el árbitro levanta la mano"
+          ],
+          "correct": 0,
+          "explanation": "Primero se identifica el control; el primer apoyo posterior es el paso uno."
+        }
+      },
+      {
+        "id": "acompanamiento",
+        "title": "Acompañamiento de balón",
+        "format": "5x5",
+        "reference": "Art. 24",
+        "information": "Durante un bote, puedes cambiar de mano sin detener el balón. Si colocas la mano debajo y lo transportas a otro punto, o haces que se detenga en la mano y continúas botando, cometes una infracción.",
+        "example": "Al cambiar de dirección, mantén un bote continuo y deja que el balón vuelva al suelo.",
+        "quiz": {
+          "prompt": "El balón reposa en la palma durante el bote y el jugador sigue botando. ¿Qué se cobra?",
+          "options": [
+            "Un saque neutral",
+            "Una falta personal",
+            "Acompañamiento"
+          ],
+          "correct": 2,
+          "explanation": "Hacer que el balón repose en la mano y luego continuar botando es acompañamiento."
+        }
+      },
+      {
+        "id": "tres-segundos",
+        "title": "Tres segundos en la pintura",
+        "format": "5x5",
+        "reference": "Art. 26",
+        "information": "Un atacante no puede permanecer más de tres segundos seguidos en la zona restringida rival mientras su equipo controla el balón vivo en campo de ataque y el reloj de juego corre.",
+        "example": "Hay consideraciones cuando intenta salir o realiza una acción de tiro en las condiciones del reglamento. Para salir de la zona, debe colocar ambos pies fuera.",
+        "quiz": {
+          "prompt": "Tu equipo controla el balón en ataque. Con el reloj corriendo, un compañero permanece inmóvil cuatro segundos dentro de la pintura rival. ¿Qué se cobra?",
+          "options": [
+            "Infracción de ocho segundos",
+            "Infracción de tres segundos",
+            "Falta de equipo"
+          ],
+          "correct": 1,
+          "explanation": "Se cumplen las condiciones de la regla de tres segundos."
+        }
+      },
+      {
+        "id": "cinco-segundos-marca",
+        "title": "Cinco segundos bajo marca",
+        "format": "5x5",
+        "reference": "Art. 27",
+        "information": "Si sostienes el balón y un rival te marca activamente en posición legal a un metro o menos, estás estrechamente marcado. Debes pasar, lanzar o botar en cinco segundos.",
+        "example": "Puedes aprovechar un pivote para encontrar una salida mientras aún tienes tiempo.",
+        "quiz": {
+          "prompt": "Sostienes el balón con una marca activa a menos de un metro. ¿Cuánto tienes para botar, pasar o lanzar?",
+          "options": [
+            "Cinco segundos",
+            "Tres segundos",
+            "Ocho segundos"
+          ],
+          "correct": 0,
+          "explanation": "La regla del jugador estrechamente marcado concede cinco segundos."
+        }
+      },
+      {
+        "id": "ocho-segundos",
+        "title": "Ocho segundos para avanzar",
+        "format": "5x5",
+        "reference": "Art. 28",
+        "information": "Cuando el equipo obtiene control de un balón vivo en su campo defensivo, cuenta con ocho segundos para llevarlo al campo de ataque. Si cruzas botando, el balón y ambos pies deben estar por completo en el campo de ataque.",
+        "example": "Cruzar solo con un pie mientras botas no completa el avance.",
+        "quiz": {
+          "prompt": "¿Cuánto tiene normalmente un equipo para avanzar el balón desde el campo defensivo al ofensivo?",
+          "options": [
+            "Ocho segundos",
+            "Veinticuatro segundos",
+            "Cinco segundos"
+          ],
+          "correct": 0,
+          "explanation": "El límite para llegar al campo ofensivo es de ocho segundos."
+        }
+      },
+      {
+        "id": "veinticuatro-segundos",
+        "title": "Reloj de lanzamiento de 24 segundos",
+        "format": "5x5",
+        "reference": "Art. 29",
+        "information": "En una posesión que parte con 24 segundos, el balón debe salir de la mano antes de la señal del reloj de lanzamiento. Después debe tocar el aro o entrar en la canasta.",
+        "example": "Un tiro que sale a tiempo pero toca solo el tablero no satisface la regla si el equipo atacante retiene la posesión al agotarse el reloj.",
+        "quiz": {
+          "prompt": "El lanzamiento sale antes de la señal, golpea solo el tablero y el ataque mantiene el balón. ¿Qué ocurre al agotarse el reloj?",
+          "options": [
+            "Se suman dos puntos",
+            "Infracción del reloj de lanzamiento",
+            "Se reinicia en 24 automáticamente"
+          ],
+          "correct": 1,
+          "explanation": "El balón debía entrar o tocar el aro tras salir antes de la señal."
+        }
+      },
+      {
+        "id": "rebote-ofensivo-y-reloj",
+        "title": "Rebote ofensivo y 14 segundos",
+        "format": "5x5",
+        "reference": "Art. 29",
+        "information": "Si un tiro toca el aro rival y recupera el mismo equipo que lanzó, el reloj de lanzamiento se ajusta a 14 segundos. Si el rival consigue el control del rebote, normalmente inicia con 24 segundos.",
+        "example": "El reloj de juego sigue su propia cuenta. Este ajuste se refiere al reloj de lanzamiento.",
+        "quiz": {
+          "prompt": "El tiro pega en el aro y tu equipo toma el rebote ofensivo. ¿Qué marca el reloj de lanzamiento?",
+          "options": [
+            "24 segundos",
+            "8 segundos",
+            "14 segundos"
+          ],
+          "correct": 2,
+          "explanation": "El mismo equipo que lanzó recuperó el balón después de tocar el aro."
+        }
+      },
+      {
+        "id": "campo-atras",
+        "title": "Retorno al campo defensivo",
+        "format": "5x5",
+        "reference": "Art. 30",
+        "information": "Una vez que el equipo controla el balón en campo de ataque, no puede ser el último en tocarlo allí y el primero en volver a tocarlo en su campo defensivo en las condiciones de esta infracción.",
+        "example": "Si pasas hacia atrás y un compañero recibe en campo defensivo sin que intervenga el rival, se cobra campo atrás.",
+        "quiz": {
+          "prompt": "Tu equipo controla en ataque. Pasas sin desvío rival a un compañero que recibe en el campo defensivo. ¿Qué se cobra?",
+          "options": [
+            "Doble bote",
+            "Campo atrás",
+            "Falta personal"
+          ],
+          "correct": 1,
+          "explanation": "El propio equipo provocó y completó el retorno al campo defensivo."
+        }
+      },
+      {
+        "id": "salto-y-flecha",
+        "title": "Salto inicial y flecha de posesión",
+        "format": "5x5",
+        "reference": "Arts. 9 y 12",
+        "information": "El primer cuarto empieza con un salto entre dos. En las situaciones de salto posteriores, la flecha de posesión alterna indica qué equipo tiene derecho al saque.",
+        "example": "Dos rivales sujetando el balón firmemente pueden provocar una situación de salto. Se consulta la flecha y su dirección cambia cuando termina el saque de posesión alterna.",
+        "quiz": {
+          "prompt": "Dos rivales sujetan firmemente el balón en mitad del partido. ¿Qué indica quién repone?",
+          "options": [
+            "La flecha de posesión alterna",
+            "El marcador",
+            "La última falta de equipo"
+          ],
+          "correct": 0,
+          "explanation": "Después del salto inicial, las situaciones de salto se resuelven por posesión alterna."
+        }
+      },
+      {
+        "id": "cambios-y-tiempo-muerto",
+        "title": "Cambios y tiempos muertos",
+        "format": "5x5",
+        "reference": "Arts. 18 y 19",
+        "information": "La sustitución se hace en una oportunidad reglamentaria, habitualmente con el balón muerto, el reloj detenido y tras finalizar la comunicación arbitral. El sustituto espera la señal para entrar.",
+        "example": "Un tiempo muerto dura un minuto. Se solicita a la mesa según las condiciones del reglamento y se concede cuando se abre la oportunidad correspondiente.",
+        "quiz": {
+          "prompt": "¿Cuándo puede entrar normalmente un sustituto?",
+          "options": [
+            "En cuanto su compañero pasa el balón",
+            "Durante una posesión con el reloj corriendo",
+            "Cuando hay oportunidad de sustitución y el árbitro autoriza la entrada"
+          ],
+          "correct": 2,
+          "explanation": "El cambio requiere una oportunidad de sustitución y la señal arbitral."
+        }
+      },
+      {
+        "id": "infraccion-o-falta",
+        "title": "Infracción o falta personal",
+        "format": "5x5",
+        "reference": "Arts. 22, 32 y 34",
+        "information": "Una infracción es una acción contraria a las reglas de juego, como pasos, doble bote o balón fuera. Normalmente se sanciona entregando un saque al rival.",
+        "example": "Una falta personal es contacto ilegal con un oponente, por ejemplo empujarlo. Su penalización depende de la jugada y del estado de faltas del equipo.",
+        "quiz": {
+          "prompt": "Un defensor empuja al atacante para quitarle espacio. ¿Qué corresponde identificar primero?",
+          "options": [
+            "Doble bote",
+            "Falta personal",
+            "Pasos"
+          ],
+          "correct": 1,
+          "explanation": "El empujón a un adversario es contacto ilegal y se evalúa como falta personal."
+        }
+      },
+      {
+        "id": "saque-designado",
+        "title": "Saque desde un punto designado",
+        "format": "5x5",
+        "reference": "Art. 17",
+        "information": "Cuando el árbitro señala un lugar de saque después de una detención, la persona repone desde detrás de la línea en el punto indicado. Debe soltar el balón dentro de cinco segundos y mantener el balón fuera del terreno hasta pasarlo.",
+        "example": "Desde ese punto puede moverse hasta un metro en total lateralmente y retroceder si hay espacio. El saque habitual de fondo tras una canasta permite desplazarse por detrás de la línea de fondo.",
+        "quiz": {
+          "prompt": "En un saque desde un punto designado, ¿qué debe hacer quien repone?",
+          "options": [
+            "Entrar con el balón en las manos",
+            "Soltar el balón dentro de cinco segundos sin entrar con él a la cancha",
+            "Desplazarse libremente a cualquier punto de la línea lateral"
+          ],
+          "correct": 1,
+          "explanation": "Quien saca suelta el balón desde fuera del terreno dentro de cinco segundos y respeta el lugar designado."
+        }
+      },
+      {
+        "id": "reloj-tras-falta",
+        "title": "Reloj de tiro tras una falta defensiva",
+        "format": "5x5",
+        "reference": "Art. 29.2.2",
+        "information": "Si la defensa comete una falta y el mismo ataque conserva un saque en su campo delantero, el reloj de tiro se ajusta a catorce segundos cuando quedaban trece o menos. Si quedaban catorce o más, conserva la cuenta.",
+        "example": "Con ocho segundos restantes, un saque en campo delantero por una falta defensiva da catorce. Con dieciocho segundos restantes, el reloj conserva dieciocho. Esta regla se refiere al caso en que la sanción es saque.",
+        "quiz": {
+          "prompt": "La defensa comete una falta. El mismo equipo saca en campo delantero y quedaban dieciocho segundos. ¿Qué marca el reloj de tiro?",
+          "options": [
+            "Catorce segundos",
+            "Veinticuatro segundos",
+            "Dieciocho segundos"
+          ],
+          "correct": 2,
+          "explanation": "Con catorce segundos o más, en ese saque se mantiene el tiempo que restaba."
+        }
+      },
+      {
+        "id": "tiro-con-decimas",
+        "title": "Lanzar con décimas en el reloj",
+        "format": "5x5",
+        "reference": "Art. 16.2.5",
+        "information": "En un saque o un rebote tras el último tiro libre, el reloj necesita indicar al menos tres décimas para que puedas recibir, controlar y lanzar. Con dos o una décima puedes anotar mediante un toque directo o un mate directo.",
+        "example": "En ese toque o mate, cuando el reloj llega a cero el balón ya debe estar separado de las manos. La diferencia es si hay tiempo para controlar la pelota antes del tiro.",
+        "quiz": {
+          "prompt": "Quedan dos décimas y vas a recibir un saque cerca del aro. ¿Qué opción podría contar?",
+          "options": [
+            "Palmear el balón directamente al aro antes de la señal",
+            "Recibirlo, botar una vez y lanzar",
+            "Sujetarlo y lanzar después de que suene la señal"
+          ],
+          "correct": 0,
+          "explanation": "Con dos décimas la regla permite un toque o mate directo que se complete a tiempo, sin recibir y armar un tiro."
+        }
+      }
+    ]
+  },
+  {
+    "id": "intermedio",
+    "name": "Intermedio",
+    "description": "Contacto, sanciones y diferencias del 3 contra 3.",
+    "topics": [
+      {
+        "id": "falta-en-tiro",
+        "title": "Falta personal en un lanzamiento",
+        "format": "5x5",
+        "reference": "Arts. 15 y 34",
+        "information": "Si una persona recibe una falta personal durante su lanzamiento y convierte, se concede la canasta y un tiro libre adicional. Si falla, recibe dos o tres tiros libres según el valor de su lanzamiento.",
+        "example": "Para reconocer el acto de tiro, el árbitro considera el inicio del gesto de lanzamiento. El artículo 15 detalla los casos en movimiento, los pases y las acciones al cierre del reloj.",
+        "quiz": {
+          "prompt": "Fallas un triple después de recibir una falta personal durante el tiro. ¿Cuántos tiros libres corresponden?",
+          "options": [
+            "Dos",
+            "Tres",
+            "Uno"
+          ],
+          "correct": 1,
+          "explanation": "El lanzamiento fallado era de tres puntos, así que se conceden tres libres."
+        }
+      },
+      {
+        "id": "penalizacion-equipo",
+        "title": "Penalización por faltas de equipo",
+        "format": "5x5",
+        "reference": "Arts. 34 y 42",
+        "information": "Después de la cuarta falta de equipo de un cuarto, las faltas personales defensivas siguientes contra alguien que no está lanzando dan dos tiros libres. Las faltas de equipo de la prórroga se suman al cuarto período.",
+        "example": "Una falta personal del equipo que controla el balón o tiene derecho a él se sanciona con saque para el rival.",
+        "quiz": {
+          "prompt": "La defensa comete su quinta falta de equipo del cuarto sobre un atacante que no lanzaba. ¿Qué corresponde?",
+          "options": [
+            "Saque para la defensa",
+            "Un libre para cualquier jugador",
+            "Dos tiros libres para quien recibió la falta"
+          ],
+          "correct": 2,
+          "explanation": "El equipo defensor ya está en penalización y la falta personal da dos libres."
+        }
+      },
+      {
+        "id": "cinco-faltas-personales",
+        "title": "Límite de faltas de un jugador",
+        "format": "5x5",
+        "reference": "Arts. 4, 19 y 41",
+        "information": "En 5 contra 5, cuando una persona acumula cinco faltas, debe salir del partido de inmediato. El equipo puede reemplazarla si dispone de un sustituto apto.",
+        "example": "Las faltas de un jugador y las faltas del equipo son dos cuentas distintas. El límite de cinco se aplica a la persona durante todo el partido.",
+        "quiz": {
+          "prompt": "Una jugadora comete su quinta falta del partido. ¿Qué ocurre?",
+          "options": [
+            "Debe salir del partido",
+            "Empieza un nuevo conteo para ella",
+            "Solo sale si su equipo tiene cuatro faltas en el cuarto"
+          ],
+          "correct": 0,
+          "explanation": "La quinta falta excluye a la jugadora del partido."
+        }
+      },
+      {
+        "id": "posicion-defensiva",
+        "title": "Posición legal de defensa",
+        "format": "5x5",
+        "reference": "Art. 33",
+        "information": "La posición legal inicial de defensa se establece mirando al rival y con ambos pies en el suelo. Después se permite desplazarse lateralmente o hacia atrás para mantenerla y saltar verticalmente dentro del propio espacio.",
+        "example": "Extender la cadera, brazos o piernas para bloquear ilegalmente el avance puede constituir falta. El árbitro considera cómo se produjo el contacto.",
+        "quiz": {
+          "prompt": "¿Qué describe una posición legal inicial de defensa?",
+          "options": [
+            "Poner un brazo extendido para frenarlo",
+            "Mirar al rival con ambos pies en el suelo",
+            "Avanzar con la cadera hacia el rival"
+          ],
+          "correct": 1,
+          "explanation": "Mirar al rival y tener los dos pies en el suelo son las condiciones de la posición inicial."
+        }
+      },
+      {
+        "id": "carga-y-bloqueo",
+        "title": "Carga y bloqueo",
+        "format": "5x5",
+        "reference": "Art. 33",
+        "information": "Una carga implica empujar o invadir con contacto ilegal el cuerpo de un rival. Un bloqueo es contacto ilegal que impide su avance. La posición defensiva y el lugar del contacto ayudan a distinguirlos.",
+        "example": "El semicírculo de no carga tiene condiciones particulares para penetraciones con un atacante en el aire. Fuera de esa situación, un atacante que embiste el torso de un defensor legal puede cometer una carga.",
+        "quiz": {
+          "prompt": "Fuera del semicírculo de no carga, el atacante con balón embiste el torso de un defensor que ya estableció posición legal. ¿Qué puede cobrar el árbitro?",
+          "options": [
+            "Una violación de 24 segundos",
+            "Un salto entre dos",
+            "Una carga del atacante"
+          ],
+          "correct": 2,
+          "explanation": "Si el defensor mantiene una posición legal y el atacante provoca el contacto en el torso, puede cobrarse carga."
+        }
+      },
+      {
+        "id": "intercepcion-ilegal",
+        "title": "Intercepción ilegal e interferencia",
+        "format": "5x5",
+        "reference": "Art. 31",
+        "information": "En un lanzamiento de campo, tocar el balón mientras está completamente por encima del aro y baja hacia la canasta puede ser intercepción ilegal si todavía puede entrar. También se protege el balón por encima del aro después de tocar el tablero en las condiciones del artículo 31.",
+        "example": "La interferencia incluye, entre otras acciones, tocar el aro o el tablero mientras el balón está en contacto con el aro tras un lanzamiento.",
+        "quiz": {
+          "prompt": "Un defensor toca un lanzamiento que está completamente por encima del aro, baja hacia la canasta y todavía puede entrar. ¿Qué se cobra?",
+          "options": [
+            "Tapón legal",
+            "Falta de equipo automática",
+            "Intercepción ilegal"
+          ],
+          "correct": 2,
+          "explanation": "La trayectoria descendente y la posición del balón por encima del aro activan la protección del tiro."
+        }
+      },
+      {
+        "id": "falta-tecnica",
+        "title": "Falta técnica",
+        "format": "5x5",
+        "reference": "Arts. 36 y 41",
+        "information": "La técnica normalmente sanciona una conducta sin contacto, como dirigirse de forma irrespetuosa a los árbitros. El reglamento 2026 distingue dos categorías; la categoría 1 cuenta para la descalificación por acumulación.",
+        "example": "Una técnica concede un tiro libre al rival. El reinicio posterior depende de quién tenía control o derecho al balón y de la situación cuando se cobró.",
+        "quiz": {
+          "prompt": "¿Cuántos tiros libres concede una falta técnica por sí misma?",
+          "options": [
+            "Uno",
+            "Dos",
+            "Tres"
+          ],
+          "correct": 0,
+          "explanation": "La sanción de una técnica concede un tiro libre al equipo rival."
+        }
+      },
+      {
+        "id": "disruptiva-y-flagrante",
+        "title": "Falta disruptiva y flagrante",
+        "format": "5x5",
+        "reference": "Arts. 37, 38 y 41",
+        "information": "La edición 2026 diferencia la falta disruptiva de la flagrante. Entre los casos de disruptiva están ciertos contactos innecesarios para detener una transición. La flagrante incluye acciones temerarias o contacto excesivo.",
+        "example": "La falta flagrante cuenta para la descalificación por acumulación. La disruptiva cuenta como falta del jugador y del equipo, con su propia penalización.",
+        "quiz": {
+          "prompt": "¿Qué tipo de falta cuenta para la descalificación por acumulación según esta distinción?",
+          "options": [
+            "La disruptiva",
+            "La flagrante",
+            "Las dos de la misma forma"
+          ],
+          "correct": 1,
+          "explanation": "La falta flagrante cuenta para esa descalificación; la disruptiva tiene su propia sanción."
+        }
+      },
+      {
+        "id": "senales-arbitrales",
+        "title": "Señales del árbitro",
+        "format": "5x5",
+        "reference": "Apéndice A",
+        "information": "Al detener el juego, el árbitro puede comunicar la causa y cómo se reanuda. Un brazo extendido en la dirección del juego indica el sentido del saque. La señal de pasos muestra los puños girando uno sobre otro.",
+        "example": "Cuando se confirma un triple, el árbitro levanta ambos brazos con tres dedos extendidos en cada mano. La señal distingue el triple convertido del intento.",
+        "quiz": {
+          "prompt": "Tras un balón fuera, el árbitro señala con el brazo hacia un lado de la cancha. ¿Qué comunica?",
+          "options": [
+            "La dirección del saque",
+            "El número de faltas del entrenador",
+            "La duración del tiempo muerto"
+          ],
+          "correct": 0,
+          "explanation": "La dirección indica hacia qué aro ataca el equipo al que corresponde reponer."
+        }
+      },
+      {
+        "id": "3x3-marcador",
+        "title": "3 contra 3: cancha y puntuación",
+        "format": "3x3",
+        "reference": "Arts. 1, 4 y 16",
+        "information": "En el 3 contra 3 FIBA se juega a un aro, con tres jugadores por equipo en cancha y hasta un sustituto por equipo. Una canasta desde la zona interior del arco vale un punto y desde la zona exterior vale dos.",
+        "example": "Cada tiro libre convertido vale un punto. El arco del 3 contra 3 separa las zonas de uno y dos puntos.",
+        "quiz": {
+          "prompt": "¿Cuánto suma una canasta de campo desde fuera del arco en 3 contra 3?",
+          "options": [
+            "Tres puntos",
+            "Un punto",
+            "Dos puntos"
+          ],
+          "correct": 2,
+          "explanation": "En 3 contra 3 la canasta desde la zona exterior del arco vale dos."
+        }
+      },
+      {
+        "id": "3x3-reloj-y-victoria",
+        "title": "3 contra 3: tiempo y victoria",
+        "format": "3x3",
+        "reference": "Arts. 1, 8 y 29",
+        "information": "El 3 contra 3 FIBA tiene diez minutos de juego reglamentario y doce segundos para lanzar. Si un equipo llega a 21 puntos o más antes de que termine el tiempo reglamentario, gana en ese momento.",
+        "example": "Si hay empate al finalizar el tiempo se juega una prórroga. En ella gana el equipo que primero añade dos puntos a su marcador.",
+        "quiz": {
+          "prompt": "El tiempo reglamentario termina 20–20. ¿Qué necesita un equipo para ganar en la prórroga?",
+          "options": [
+            "Anotar el primer punto",
+            "Ser el primero en sumar dos puntos en la prórroga",
+            "Esperar a que se cumplan otros diez minutos"
+          ],
+          "correct": 1,
+          "explanation": "La prórroga termina cuando un equipo suma dos puntos nuevos."
+        }
+      },
+      {
+        "id": "3x3-reinicio-y-despeje",
+        "title": "3 contra 3: reinicio y balón detrás del arco",
+        "format": "3x3",
+        "reference": "Arts. 17 y 30",
+        "information": "Si el equipo defensor recupera el balón con un robo, tapón o rebote defensivo, debe llevarlo detrás del arco antes de intentar anotar. Tras un rebote ofensivo puede seguir atacando.",
+        "example": "Después de una canasta de campo, el rival suele retomar el balón dentro de la cancha, debajo del aro, para llevarlo detrás del arco. Una detención que entrega la posesión, como balón fuera, se reinicia con un check-ball arriba del arco.",
+        "quiz": {
+          "prompt": "Tu equipo recupera un rebote defensivo bajo el aro en 3 contra 3. ¿Qué debe hacer antes de tirar?",
+          "options": [
+            "Llevar el balón detrás del arco",
+            "Sacar desde detrás de la línea de fondo",
+            "Pedir un salto entre dos"
+          ],
+          "correct": 0,
+          "explanation": "Tras recuperar en defensa debes llevar el balón fuera del arco antes de intentar anotar."
+        }
+      },
+      {
+        "id": "3x3-faltas-de-equipo",
+        "title": "3 contra 3: faltas de equipo",
+        "format": "3x3",
+        "reference": "Arts. 36, 37 y 41",
+        "information": "En el 3 contra 3, las faltas defensivas comunes séptima, octava y novena de equipo conceden dos tiros libres. Desde la décima, la misma clase de falta concede dos libres y posesión.",
+        "example": "Las faltas en ataque y las faltas técnicas tienen su propio tratamiento. Cuando mires el marcador, identifica primero el tipo de falta y luego el número acumulado del equipo.",
+        "quiz": {
+          "prompt": "En 3 contra 3 se cobra la décima falta personal defensiva común de un equipo. ¿Qué recibe el rival?",
+          "options": [
+            "Solo un check-ball",
+            "Dos tiros libres y posesión",
+            "Solo un tiro libre"
+          ],
+          "correct": 1,
+          "explanation": "A partir de la décima falta defensiva común se conceden dos tiros libres y posesión."
+        }
+      },
+      {
+        "id": "3x3-balon-retenido",
+        "title": "3 contra 3: balón retenido",
+        "format": "3x3",
+        "reference": "Arts. 12 y 17",
+        "information": "Si rivales sujetan firmemente el balón y ninguno puede ganarlo sin fuerza excesiva, el árbitro señala balón retenido. En 3 contra 3, el último equipo defensor recibe el siguiente check-ball.",
+        "example": "El check-ball se hace arriba, detrás del arco. Quien estaba defendiendo pasa a atacar y recibe el balón de un rival para reanudar el juego.",
+        "quiz": {
+          "prompt": "Dos rivales retienen el balón. A estaba atacando y B defendía. ¿Quién recibe el check-ball?",
+          "options": [
+            "A, por haber atacado primero",
+            "El equipo que marque la flecha de posesión alterna",
+            "B, porque era el último equipo defensor"
+          ],
+          "correct": 2,
+          "explanation": "En esta situación de 3 contra 3, el último equipo defensor obtiene el check-ball."
+        }
+      },
+      {
+        "id": "3x3-cambios-y-pausa",
+        "title": "3 contra 3: cambios y tiempo muerto",
+        "format": "3x3",
+        "reference": "Arts. 18 y 19",
+        "information": "En 3 contra 3 cada equipo dispone de un tiempo muerto de treinta segundos. El cambio se realiza con balón muerto, antes de un check-ball o tiro libre, según la oportunidad reglamentaria.",
+        "example": "Quien sale y quien entra hacen contacto físico detrás de la línea de fondo opuesta al aro. El cambio se completa fuera del campo y no hace falta una señal de la mesa.",
+        "quiz": {
+          "prompt": "¿Dónde se hace el contacto para un cambio en 3 contra 3?",
+          "options": [
+            "Detrás de la línea de fondo opuesta al aro",
+            "Debajo del aro que se usa para jugar",
+            "En el centro del arco"
+          ],
+          "correct": 0,
+          "explanation": "El contacto entre quien sale y quien entra ocurre detrás de la línea de fondo opuesta al aro."
+        }
+      }
+    ]
+  }
+]

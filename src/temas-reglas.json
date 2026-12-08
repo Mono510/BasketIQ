@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cancha-y-partido",
+    "title": "Cancha y desarrollo del partido",
+    "description": "Ubica las líneas y los aros, sigue el tiempo del partido y reconoce cuándo el balón sale.",
+    "points": ["ubicate-en-la-cancha", "equipo-y-objetivo", "cuartos-y-prorroga", "ultimo-toque"]
+  },
+  {
+    "id": "puntuacion-y-saques",
+    "title": "Puntuación, tiros libres y saques",
+    "description": "Aprende cuánto vale cada lanzamiento y cómo se vuelve a jugar después de una canasta.",
+    "points": ["valor-canastas", "linea-triple", "tiro-libre", "saque-de-fondo"]
+  },
+  {
+    "id": "manejo-del-balon",
+    "title": "Control y manejo del balón",
+    "description": "Distingue cuándo tu equipo controla el balón y qué puedes hacer mientras botas o después de recogerlo.",
+    "points": ["control-balon", "jugar-con-las-manos", "inicio-y-fin-del-bote", "doble-bote"]
+  },
+  {
+    "id": "organizacion-del-partido",
+    "title": "Cómo se organiza el partido",
+    "description": "Identifica qué pone el balón en juego, cómo empiezan los cuartos y quién controla los relojes.",
+    "points": ["balon-vivo-y-muerto", "inicio-y-descansos", "arbitros-y-mesa"]
+  },
+  {
+    "id": "movimiento-e-infracciones",
+    "title": "Movimiento e infracciones",
+    "description": "Aplica el pivote y la regla de los pasos, reconoce el acompañamiento y distingue una infracción de una falta.",
+    "points": ["pie-de-pivote", "pasos-en-movimiento", "acompanamiento", "infraccion-o-falta"]
+  },
+  {
+    "id": "relojes-del-juego",
+    "title": "Relojes y límites de tiempo",
+    "description": "Reconoce las cuentas de tres, cinco, ocho y veinticuatro segundos, y cuándo el reloj de tiro pasa a catorce.",
+    "points": ["tres-segundos", "cinco-segundos-marca", "ocho-segundos", "veinticuatro-segundos", "rebote-ofensivo-y-reloj"]
+  },
+  {
+    "id": "posesion-y-reinicios",
+    "title": "Posesión y reinicios",
+    "description": "Aprende cómo se resuelven el campo atrás, las situaciones de salto, los cambios y los tiempos muertos.",
+    "points": ["campo-atras", "salto-y-flecha", "cambios-y-tiempo-muerto"]
+  },
+  {
+    "id": "saques-y-ajustes-de-reloj",
+    "title": "Saques y ajustes del reloj",
+    "description": "Resuelve un saque desde el lugar señalado, ajusta el reloj de tiro y distingue qué jugada cabe en las últimas décimas.",
+    "points": ["saque-designado", "reloj-tras-falta", "tiro-con-decimas"]
+  },
+  {
+    "id": "defensa-y-lanzamientos",
+    "title": "Defensa, contacto y lanzamientos",
+    "description": "Distingue una defensa legal, una carga, una falta durante el tiro y una intercepción ilegal.",
+    "points": ["posicion-defensiva", "carga-y-bloqueo", "falta-en-tiro", "intercepcion-ilegal"]
+  },
+  {
+    "id": "faltas-y-arbitraje",
+    "title": "Faltas y arbitraje",
+    "description": "Interpreta las señales del árbitro y entiende las faltas personales, de equipo y de conducta.",
+    "points": ["senales-arbitrales", "cinco-faltas-personales", "penalizacion-equipo", "falta-tecnica", "disruptiva-y-flagrante"]
+  },
+  {
+    "id": "reglas-del-3x3",
+    "title": "Cómo se juega el 3 contra 3",
+    "description": "Compara el marcador, los relojes y los reinicios del 3 contra 3 FIBA.",
+    "points": ["3x3-marcador", "3x3-reloj-y-victoria", "3x3-reinicio-y-despeje"]
+  },
+  {
+    "id": "3x3-faltas-y-pausas",
+    "title": "3 contra 3: faltas, cambios y pausas",
+    "description": "Aplica las sanciones de equipo, resuelve un balón retenido y aprende cómo hacer un cambio.",
+    "points": ["3x3-faltas-de-equipo", "3x3-balon-retenido", "3x3-cambios-y-pausa"]
+  }
+]
