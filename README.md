@@ -13,7 +13,7 @@ npm.cmd run build:reunion
 npm.cmd run reunion
 ```
 
-La demo se abre en `http://localhost:8091`. El resultado de la exportación queda en `dist/`. El paquete de cada release corresponde al código de su etiqueta. Las conversaciones con Gemini requieren el servidor descrito más abajo. El análisis por video carga sus modelos por internet y procesa cada archivo en el navegador.
+La demo se abre en `http://localhost:8091`. El resultado de la exportación queda en `dist/`. El paquete de cada release corresponde al código de su etiqueta. La compilación para reuniones usa el catálogo local. Para conversar con Gemini, ejecuta la app en modo de desarrollo y configura el servidor descrito más abajo. El análisis por video carga sus modelos por internet y procesa cada archivo en el navegador.
 
 ## Vista previa
 

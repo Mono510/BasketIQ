@@ -35,7 +35,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "build:reunion": "node scripts/crear-demo.cjs",
-    "reunion": "expo serve --port 8091",
+    "reunion": "npx --yes serve@14.2.6 --single --listen tcp://127.0.0.1:8091 dist",
     "coach:server": "node --env-file-if-exists=.env.coach.local scripts/coach-gemini.cjs",
     "typecheck": "tsc --noEmit",
     "guide": "node scripts/generar-guia.mjs"
