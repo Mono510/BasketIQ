@@ -79,7 +79,13 @@ function continuousLift(points: TimedPoint[]) {
   }
   if (best.length < 4) return undefined;
   const start = best.reduce((lowest, point, index) => point.y >= best[lowest].y && index <= best.length - 4 ? index : lowest, 0);
-  const path = best.slice(start);
+  // Exclude waiting with the ball and holding the finish from the lift.
+  let begin = start;
+  let end = best.length - 1;
+  while (begin < end && best[begin].y - best[begin + 1].y < 0.009) begin++;
+  while (end > begin && Math.abs(best[end - 1].y - best[end].y) < 0.009) end--;
+  const path = best.slice(begin, end + 1);
+  if (path.length < 4) return undefined;
   const first = path[0];
   const last = path.at(-1)!;
   if (first.y - last.y < 0.045) return undefined;

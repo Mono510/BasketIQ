@@ -1,3 +1,4 @@
+import { scoreShot } from './shot-score';
 import { Asset } from 'expo-asset';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
@@ -139,7 +140,7 @@ export function ShotAnalysisPanel() {
   return (
     <View style={panel.stack}>
       <View style={[styles.card, panel.stack]}>
-        <Text style={styles.description}>Graba un tiro con cámara fija y deja espacio para ver los pies, el cuerpo y la pelota. El análisis se hace en este navegador.</Text>
+        <Text style={styles.description}>Graba un tiro en suspensión para ver qué porcentaje de los criterios técnicos cumples. Usa cámara fija y deja espacio para ver los pies, el cuerpo y la pelota. El análisis se hace en este navegador.</Text>
         <input ref={picker} type="file" accept="video/*,.mp4,.mov,.webm" aria-label="Archivo de video"
           style={{ display: 'none' }} onChange={event => {
             const file = event.currentTarget.files?.[0];
@@ -200,6 +201,7 @@ export function ShotAnalysisPanel() {
       {frames && (
         <View style={panel.stack}>
           <SectionTitle>Detalle del tiro</SectionTitle>
+          {motion && <ShotScore result={scoreShot(report, motion)} />}
           <CoachCard specialty="tecnica" message={observation} />
           <Text style={styles.description}>
             Brazo visible en {tracked} de {frames.length} muestras. Los ángulos son estimaciones en la imagen y dependen del encuadre.
@@ -210,6 +212,30 @@ export function ShotAnalysisPanel() {
           {report && <ShotDetails report={report} showFrame={showFrame} />}
         </View>
       )}
+    </View>
+  );
+}
+
+function ShotScore({ result }: { result: ReturnType<typeof scoreShot> }) {
+  const { checks, measured, passed, percent } = result;
+  return (
+    <View style={styles.progressCard} accessibilityLiveRegion="polite">
+      <Text style={styles.progressLabel}>Técnica del tiro en suspensión · Beta</Text>
+      {percent !== undefined ? <>
+        <Text style={styles.progressValue}>{percent}%</Text>
+        <View style={styles.track}>
+          <View style={[styles.filled, { width: `${percent}%` }]} />
+        </View>
+        <Text style={styles.label}>{passed} de {measured} criterios medidos cumplidos</Text>
+      </> : <Text style={styles.label}>Sin puntuación · Graba el tiro completo con el brazo de tiro hacia la cámara.</Text>}
+      <Text style={styles.description}>Se midieron {measured} de {checks.length} criterios. Cada uno pesa lo mismo. Para puntuar necesitamos ver la preparación, el codo arriba y al menos tres criterios.</Text>
+      {checks.map(check => (
+        <View key={check.label} style={panel.criterion}>
+          <Text style={styles.label}>{check.label} · {check.pass === undefined ? 'Sin datos' : check.pass ? 'Cumple' : 'Revisar'}</Text>
+          <Text style={styles.description}>{check.detail}</Text>
+        </View>
+      ))}
+      <Text style={styles.description}>Referencias experimentales pendientes de validación con un entrenador. El ángulo de cámara influye en las medidas. El porcentaje no predice si encestas.</Text>
     </View>
   );
 }
@@ -379,6 +405,7 @@ function VideoOverlay({ frame, overlay, motion, size }: { frame: ShotFrame; over
 
 const panel = StyleSheet.create({
   stack: { gap: 12 },
+  criterion: { borderTopWidth: 1, borderTopColor: colors.border, paddingTop: 9, gap: 3 },
   measurement: { gap: 7 },
   actions: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   option: {
