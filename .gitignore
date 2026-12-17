@@ -44,3 +44,33 @@ __pycache__/
 # generated native folders
 /ios
 /android
+
+# Credenciales, datos locales y respaldos privados
+.npmrc
+*.env
+credentials*.json
+service-account*.json
+*firebase-adminsdk*.json
+*.pfx
+*.keystore
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.zip
+/privado/
+/private/
+/uploads/
+/grabaciones/
+/participantes/
+
+# Solo los videos educativos revisados se agregan explícitamente con git add -f.
+# Los videos ya versionados siguen recibiendo actualizaciones.
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.avi
+*.mkv
+*.3gp
+*.heic

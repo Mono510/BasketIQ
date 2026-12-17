@@ -2,6 +2,12 @@
 
 App en Expo y React Native con Inicio, Módulos y Sesiones. «Reglas y bases» reúne 45 videos animados en español en doce temas generales repartidos en Básico, Fundamentos e Intermedio. Cada video dura al menos 30 segundos. Cada tema incluye de tres a cinco videos, una lectura por contenido y un quiz que cubre el tema completo. La guía PDF usa la misma agrupación. Técnica, Táctica y Psicología deportiva tienen seis sesiones por módulo con video narrado, transcripción y quiz. [Diseño de BasketIQ en Figma](https://www.figma.com/design/6NOm0CiLyvzBclf7PE16wL?node-id=32-546)
 
+## Colaboración en el repositorio público
+
+Cada colaborador configura su propio proyecto de Gemini y su clave local. Nunca guardes una clave en variables `EXPO_PUBLIC_*`, capturas, mensajes de error o archivos compartidos. Si se publica una clave, revócala en el proveedor y revisa el consumo.
+
+Guarda los videos de participantes, conversaciones, planillas e informes fuera de la carpeta del proyecto. Expo publica el contenido de `public/` incluso cuando Git lo ignora. La demo admite únicamente `pose-runtime.js` en esa carpeta. Revisa los cambios con `git diff --cached` antes de subirlos. Para incorporar un video educativo nuevo, comprueba que se pueda distribuir y agrega solo su ruta con `git add -f -- ruta/del/video.mp4`.
+
 ## Versiones para reuniones
 
 La rama `main` guarda el historial de cambios verificados. Las versiones para la UDP tienen una etiqueta `vX.Y.Z` y una entrada en [el historial de versiones](CHANGELOG.md). La versión se muestra al final de Inicio.
